@@ -1,26 +1,3 @@
 {
-  "version": 2,
-  "public": false,
-  "rewrites": [
-    {
-      "source": "/",
-      "destination": "/frontend/index.html"
-    },
-    {
-      "source": "/favicon.ico",
-      "destination": "/frontend/favicon.svg"
-    },
-    {
-      "source": "/favicon.svg",
-      "destination": "/frontend/favicon.svg"
-    },
-    {
-      "source": "/assets/(.*)",
-      "destination": "/frontend/assets/$1"
-    },
-    {
-      "source": "/(.*)",
-      "destination": "/frontend/$1"
-    }
-  ]
+  "outputDirectory": "frontend"
 }
