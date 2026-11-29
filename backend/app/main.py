@@ -30,8 +30,11 @@ app.include_router(dashboard.router)
 
 @app.on_event("startup")
 async def startup():
-    await ensure_indexes()
-    await seed()
+    try:
+        await ensure_indexes()
+        await seed()
+    except Exception as e:
+        print(f"Warning: Database initialization error on startup: {e}")
 
 
 @app.on_event("shutdown")
