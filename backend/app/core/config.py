@@ -24,10 +24,7 @@ load_dotenv(BACKEND_DIR / ".env", override=True)
 
 class Settings:
     PROJECT_NAME: str = "Rental Marketplace MVP"
-    DATABASE_URL: str = os.getenv(
-        "DATABASE_URL",
-        "mongodb+srv://techlearnersoffl_db_user:CvSFLkjsppObfPBi@cluster0.wic7p6p.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0"
-    )
+    DATABASE_URL: str = os.getenv("DATABASE_URL", "mongodb://localhost:27017")
     DB_NAME: str = os.getenv("DB_NAME", "rental_marketplace")
     JWT_SECRET: str = os.getenv("JWT_SECRET", "dev-secret-change-me")
     JWT_ALGORITHM: str = os.getenv("JWT_ALGORITHM", "HS256")

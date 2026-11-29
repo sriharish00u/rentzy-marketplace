@@ -9,7 +9,7 @@
 Auth.requireAuth(['customer','owner','admin']);
 UI.pageShell('requests', `<section class="page"><div class="container"><h1 class="section-title">Booking requests</h1><p class="section-sub">Approve or reject rental requests from customers.</p>
 <div class="card" style="margin-top:20px"><div class="card-body table-wrap"><table class="table"><thead><tr><th>Product</th><th>Customer</th><th>Dates</th><th>Total</th><th>Status</th><th>Actions</th></tr></thead><tbody id="rows"></tbody></table></div></div></div></section>`);
-async function load(){const rows=document.getElementById('rows'); try{const items=await API.get('/api/bookings');
+async function load(){const rows=document.getElementById('rows'); try{const items=await API.get('/api/bookings?as_owner=true');
  rows.innerHTML=items.map(b=>`<tr><td>${b.product_title||''}</td><td>${b.customer_name||''}</td><td class="mono" style="font-size:13px">${b.start_date} → ${b.end_date}</td><td class="mono">${UI.fmtINR(b.pricing_breakdown?.total)}</td><td>${UI.badge(b.status)}</td><td style="display:flex;gap:6px;flex-wrap:wrap">
  ${b.status==='pending'?`<button class="btn btn-sm btn-primary" onclick="setStatus('${b.id}','approved')">Approve</button><button class="btn btn-sm btn-danger" onclick="setStatus('${b.id}','rejected')">Reject</button>`:''}
  ${b.status==='confirmed'?`<button class="btn btn-sm btn-outline" onclick="setStatus('${b.id}','active')">Mark Active</button>`:''}

@@ -20,16 +20,24 @@ async def check_availability(db, product_id: str, start: str, end: str, exclude_
 
 
 @router.get("")
-async def list_bookings(user=Depends(get_current_user)):
+async def list_bookings(user=Depends(get_current_user), as_owner: bool = False, as_renter: bool = False):
     db = get_db()
-    role = user["role"]
+    role = user.get("role")
     uid = str(user["_id"])
     filt = {}
-    if role == CUSTOMER:
-        filt["customer_id"] = uid
+    if role == ADMIN:
+        filt = {}
+    elif as_owner:
+        filt = {"owner_id": uid}
+    elif as_renter:
+        filt = {"customer_id": uid}
+    elif role == CUSTOMER:
+        filt = {"customer_id": uid}
     elif role == OWNER:
-        filt["owner_id"] = uid
-    # admin sees all
+        filt = {"owner_id": uid}
+    else:
+        # Unified 'user' role: list bookings where user is either customer or owner
+        filt = {"$or": [{"customer_id": uid}, {"owner_id": uid}]}
     items = []
     async for b in db.bookings.find(filt).sort("created_at", -1):
         items.append(serialize_doc(b))

@@ -27,7 +27,12 @@ async def get_current_user(creds: HTTPAuthorizationCredentials | None = Depends(
 
 def require_roles(*roles: str):
     async def checker(user=Depends(get_current_user)):
-        if user.get("role") not in roles:
+        user_role = user.get("role")
+        # Treat 'user' as general marketplace user (matches customer or owner privileges)
+        allowed = set(roles)
+        if "customer" in allowed or "owner" in allowed:
+            allowed.add("user")
+        if user_role not in allowed:
             raise HTTPException(status_code=status.HTTP_403_FORBIDDEN, detail="Insufficient role")
         return user
     return checker
