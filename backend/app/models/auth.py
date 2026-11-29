@@ -5,7 +5,7 @@ class RegisterRequest(BaseModel):
     email: EmailStr
     phone: str = Field(min_length=8, max_length=20)
     password: str = Field(min_length=6, max_length=128)
-    role: str = Field(pattern="^(customer|owner)$")
+    role: str = Field(default="user", pattern="^(user|customer|owner)$")
 
 class LoginRequest(BaseModel):
     email: EmailStr

@@ -16,7 +16,7 @@
     } else if (role === 'admin') {
       links = `<a href="/admin-dashboard.html" ${active==='dashboard'?'class="active"':''}>Dashboard</a><a href="/admin-users.html" ${active==='users'?'class="active"':''}>KYC & Users</a><a href="/admin-bookings.html" ${active==='bookings'?'class="active"':''}>Bookings</a><a href="/search.html" ${active==='search'?'class="active"':''}>Marketplace</a>`;
     } else {
-      // Unified role (customer + owner): can browse, rent, list products, manage requests, track bookings
+      // Unified user: can browse, rent, list products, manage requests, track bookings
       links = `
         <a href="/home.html" ${active==='home'?'class="active"':''}>Home</a>
         <a href="/search.html" ${active==='search'?'class="active"':''}>Browse</a>
@@ -27,7 +27,7 @@
         <a href="/my-bookings.html" ${active==='bookings'?'class="active"':''}>My Rentals</a>
         <a href="/profile.html" ${active==='profile'?'class="active"':''}>Profile</a>`;
     }
-    const right = u ? `<span class="text-secondary" style="font-size:13px">${u.name} (${u.role})</span><button class="btn btn-outline btn-sm" onclick="Auth.logout()">Logout</button>` : `<a class="btn btn-outline btn-sm" href="/login.html">Login</a><a class="btn btn-primary btn-sm" href="/register.html">Get Started</a>`;
+    const right = u ? `<span class="text-secondary" style="font-size:13px">${u.name}</span><button class="btn btn-outline btn-sm" onclick="Auth.logout()">Logout</button>` : `<a class="btn btn-outline btn-sm" href="/login.html">Login</a><a class="btn btn-primary btn-sm" href="/register.html">Get Started</a>`;
     document.getElementById('app-nav').innerHTML = `
       <div class="topbar"><div class="container topbar-inner">
         <a class="brand" href="${u ? (u.role==='admin'?'/admin-dashboard.html':'/owner-dashboard.html') : '/index.html'}"><span class="brand-mark">R</span>Rentzy</a>

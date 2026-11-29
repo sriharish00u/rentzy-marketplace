@@ -9,7 +9,16 @@
     const token = window.Auth ? window.Auth.getToken() : (function(){ try { return localStorage.getItem('token'); } catch(e) { return null; } })();
     const headers = { 'Content-Type': 'application/json', ...(opts.headers || {}) };
     if (token) headers.Authorization = `Bearer ${token}`;
-    const res = await fetch(API_BASE + path, { ...opts, headers });
+    let res;
+    try {
+      res = await fetch(API_BASE + path, { ...opts, headers });
+      if (window.JoyfulLoader) window.JoyfulLoader.complete();
+    } catch (networkErr) {
+      if (networkErr.name === 'TypeError' || (networkErr.message && networkErr.message.includes('fetch'))) {
+        throw new Error('Backend is sleeping or starting up (Render free tier). Please wait a few seconds and try again.');
+      }
+      throw networkErr;
+    }
     const text = await res.text();
     let data;
     try { data = text ? JSON.parse(text) : null; } catch { data = text; }

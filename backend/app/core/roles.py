@@ -1,6 +1,7 @@
+USER = "user"
 CUSTOMER = "customer"
 OWNER = "owner"
 ADMIN = "admin"
-# Customers and owners share unified marketplace rights (both can list and rent)
-MARKETPLACE_USER = {CUSTOMER, OWNER}
-ALL_ROLES = {CUSTOMER, OWNER, ADMIN}
+# Unified user model: any user/customer/owner can list and rent
+MARKETPLACE_USER = {USER, CUSTOMER, OWNER}
+ALL_ROLES = {USER, CUSTOMER, OWNER, ADMIN}

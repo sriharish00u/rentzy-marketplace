@@ -55,8 +55,8 @@
   function requireAuth(roles) {
     const u = getUser();
     if (!u || !getToken()) { location.href = '/login.html'; return null; }
-    if (roles && !roles.includes(u.role)) {
-      location.href = u.role === 'admin' ? '/admin-dashboard.html' : u.role === 'owner' ? '/owner-dashboard.html' : '/home.html';
+    if (roles && !roles.includes(u.role) && !roles.includes('user') && u.role !== 'user') {
+      location.href = u.role === 'admin' ? '/admin-dashboard.html' : '/owner-dashboard.html';
       return null;
     }
     return u;

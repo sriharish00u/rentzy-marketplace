@@ -1,0 +1,160 @@
+/* Joyful Splash / Gateway Loader */
+.joyful-loader-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  background: radial-gradient(circle at 50% 40%, #ffffff 0%, #eff6ff 50%, #dbeafe 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.45s cubic-bezier(0.4, 0, 0.2, 1), visibility 0.45s ease;
+  font-family: var(--font, sans-serif);
+}
+
+.joyful-loader-backdrop.fade-out {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.joyful-loader-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 24px;
+}
+
+.joyful-icon-wrapper {
+  position: relative;
+  width: 90px;
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.joyful-aura {
+  position: absolute;
+  inset: -12px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(15, 82, 186, 0.25) 0%, rgba(0, 180, 216, 0) 70%);
+  animation: joyfulPulse 2s ease-in-out infinite;
+}
+
+.joyful-bubble {
+  position: relative;
+  width: 72px;
+  height: 72px;
+  border-radius: 22px;
+  background: linear-gradient(135deg, #0f52ba 0%, #00b4d8 100%);
+  box-shadow: 0 12px 28px -4px rgba(15, 82, 186, 0.38);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 34px;
+  animation: joyfulBounce 1.6s cubic-bezier(0.28, 0.84, 0.42, 1) infinite;
+}
+
+.joyful-title {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #0f172a;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.joyful-title span {
+  background: linear-gradient(135deg, #0f52ba, #00b4d8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.joyful-status {
+  font-size: 14px;
+  color: #64748b;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.joyful-dots span {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  background-color: #0f52ba;
+  border-radius: 50%;
+  animation: joyfulDotWave 1.4s infinite ease-in-out both;
+}
+
+.joyful-dots span:nth-child(1) { animation-delay: -0.32s; }
+.joyful-dots span:nth-child(2) { animation-delay: -0.16s; }
+.joyful-dots span:nth-child(3) { animation-delay: 0s; }
+
+.joyful-retry-box {
+  margin-top: 18px;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.joyful-retry-box.active {
+  display: flex;
+}
+
+.joyful-retry-btn {
+  background: #0f52ba;
+  color: #fff;
+  border: none;
+  padding: 8px 18px;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(15, 82, 186, 0.2);
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.joyful-retry-btn:hover {
+  background: #0b3c8a;
+  transform: translateY(-1px);
+}
+
+@keyframes joyfulBounce {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-12px) scale(1.04);
+  }
+}
+
+@keyframes joyfulPulse {
+  0%, 100% {
+    transform: scale(0.9);
+    opacity: 0.4;
+  }
+  50% {
+    transform: scale(1.2);
+    opacity: 0.8;
+  }
+}
+
+@keyframes joyfulDotWave {
+  0%, 80%, 100% {
+    transform: scale(0.6);
+    opacity: 0.4;
+  }
+  40% {
+    transform: scale(1.2);
+    opacity: 1;
+  }
+}
