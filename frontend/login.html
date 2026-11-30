@@ -17,12 +17,6 @@ UI.pageShell('login', `<section class="page"><div class="container" style="max-w
     <button class="btn btn-primary" style="width:100%" type="submit">Login</button>
   </form>
   <p class="text-secondary" style="margin-top:16px;font-size:14px">No account? <a href="/register.html">Register</a> · <a href="/admin-login.html">Admin login</a></p>
-  <div class="alert alert-success" style="margin-top:16px;font-size:13px">
-    <strong>Demo Credentials:</strong><br>
-    Customer: <code>customer.ananya@rentzy.com</code> / <code>Password@123</code><br>
-    Owner: <code>owner.aarav@rentzy.com</code> / <code>Password@123</code><br>
-    Admin: <code>admin.rajesh@rentzy.com</code> / <code>Password@123</code>
-  </div>
 </div></div></div></section>`);
 document.getElementById('form').onsubmit = async (e) => {
   e.preventDefault(); const msg=document.getElementById('msg'); msg.innerHTML='';
