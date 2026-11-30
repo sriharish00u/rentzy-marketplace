@@ -19,11 +19,10 @@ const id=new URLSearchParams(location.search).get('id');
           <h1 style="font-size:32px;line-height:1.2;font-weight:800">${p.title}</h1>
           <p class="text-secondary" style="margin-top:8px">${p.location||''}</p>
           <p style="margin-top:16px;color:var(--text-secondary)">${p.description||''}</p>
-          <div class="grid grid-4" style="margin-top:20px">
+          <div class="grid grid-3" style="margin-top:20px">
             <div class="card card-body"><div class="text-secondary" style="font-size:12px">Hour</div><div class="price">${UI.fmtINR(p.pricing?.hour||0)}</div></div>
             <div class="card card-body"><div class="text-secondary" style="font-size:12px">Day</div><div class="price">${UI.fmtINR(p.pricing?.day||0)}</div></div>
             <div class="card card-body"><div class="text-secondary" style="font-size:12px">Week</div><div class="price">${UI.fmtINR(p.pricing?.week||0)}</div></div>
-            <div class="card card-body"><div class="text-secondary" style="font-size:12px">Month</div><div class="price">${UI.fmtINR(p.pricing?.month||0)}</div></div>
           </div>
         </div>
       </div>

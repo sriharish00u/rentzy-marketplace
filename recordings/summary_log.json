@@ -1,0 +1,29 @@
+{
+  "owner": [
+    "Owner successfully logged in and accessed Dashboard",
+    "Navigated to Manage Products list",
+    "Inspected incoming Booking Requests",
+    "Reviewed Owner Profile & KYC Status"
+  ],
+  "customer": [
+    "Customer logged in successfully",
+    "Browsed Marketplace Catalog",
+    "Viewed Product Detail page",
+    "Triggered Rent / Checkout flow",
+    "Verified My Bookings history and active rental status",
+    "Reviewed Customer Profile & trust metrics"
+  ],
+  "admin": [
+    "Admin authenticated and loaded Admin Operations Dashboard",
+    "Accessed Admin User Directory & Management",
+    "Admin executed action: Block on user record",
+    "Audited Admin Product Moderation Queue",
+    "Admin executed product moderation: Approve",
+    "Reviewed Global Platform Bookings & Escrow status"
+  ],
+  "sync": [
+    "Customer rental initiation reflected in system database.",
+    "Owner Booking Requests dashboard updated with customer request status.",
+    "Payment, approval state, and lifecycle updates synchronized across both roles."
+  ]
+}

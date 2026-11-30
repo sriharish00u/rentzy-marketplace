@@ -47,7 +47,29 @@ async def list_products(q: str | None = None, category_id: str | None = None, st
         filt["$or"] = [{"title": {"$regex": q, "$options": "i"}}, {"description": {"$regex": q, "$options": "i"}}, {"location": {"$regex": q, "$options": "i"}}]
     items = []
     async for p in db.products.find(filt).sort("created_at", -1):
-        items.append(serialize_doc(p))
+        doc = serialize_doc(p)
+        # Fetch owner metadata
+        if p.get("owner_id") and ObjectId.is_valid(str(p["owner_id"])):
+            owner = await db.users.find_one({"_id": ObjectId(p["owner_id"])})
+            if owner:
+                doc["owner_name"] = owner.get("name")
+                doc["owner_email"] = owner.get("email")
+                doc["owner_kyc"] = owner.get("kyc_status", "pending")
+        # Fetch active booking if any
+        active_b = await db.bookings.find_one({
+            "product_id": str(p["_id"]),
+            "status": {"$in": ["confirmed", "transit", "received_by_cus", "active", "resent", "return_transit"]}
+        })
+        if active_b:
+            doc["active_booking"] = {
+                "id": str(active_b["_id"]),
+                "customer_name": active_b.get("customer_name"),
+                "status": active_b.get("status"),
+                "tracking_id": active_b.get("tracking_id"),
+                "start_date": active_b.get("start_date"),
+                "end_date": active_b.get("end_date"),
+            }
+        items.append(doc)
     return items
 
 
@@ -57,7 +79,29 @@ async def my_products(user=Depends(require_roles(CUSTOMER, OWNER, ADMIN))):
     filt = {} if user["role"] == "admin" else {"owner_id": str(user["_id"])}
     items = []
     async for p in db.products.find(filt).sort("created_at", -1):
-        items.append(serialize_doc(p))
+        doc = serialize_doc(p)
+        # Fetch owner metadata
+        if p.get("owner_id") and ObjectId.is_valid(str(p["owner_id"])):
+            owner = await db.users.find_one({"_id": ObjectId(p["owner_id"])})
+            if owner:
+                doc["owner_name"] = owner.get("name")
+                doc["owner_email"] = owner.get("email")
+                doc["owner_kyc"] = owner.get("kyc_status", "pending")
+        # Fetch active booking if any
+        active_b = await db.bookings.find_one({
+            "product_id": str(p["_id"]),
+            "status": {"$in": ["confirmed", "transit", "received_by_cus", "active", "resent", "return_transit"]}
+        })
+        if active_b:
+            doc["active_booking"] = {
+                "id": str(active_b["_id"]),
+                "customer_name": active_b.get("customer_name"),
+                "status": active_b.get("status"),
+                "tracking_id": active_b.get("tracking_id"),
+                "start_date": active_b.get("start_date"),
+                "end_date": active_b.get("end_date"),
+            }
+        items.append(doc)
     return items
 
 

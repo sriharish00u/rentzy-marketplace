@@ -1,30 +1,203 @@
 <!DOCTYPE html><html lang="en"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Add Product - Rentzy</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/tokens.css"><link rel="stylesheet" href="/assets/css/base.css"><link rel="stylesheet" href="/assets/css/components.css">
+<style>
+.upload-dropzone {
+  border: 2px dashed var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+  text-align: center;
+  background: var(--surface-subtle);
+  cursor: pointer;
+  transition: border-color .2s, background .2s;
+}
+.upload-dropzone:hover, .upload-dropzone.dragover {
+  border-color: var(--primary);
+  background: var(--primary-light);
+}
+.preview-gallery {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+}
+.preview-thumb {
+  position: relative;
+  width: 90px;
+  height: 90px;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+.preview-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.preview-thumb .remove-btn {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  background: rgba(0,0,0,0.65);
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  font-size: 11px;
+}
+</style>
 </head><body><div id="app-nav"></div><main id="app-main"></main>
+<script src="/assets/js/joyful-loader.js"></script>
 <script src="/assets/js/api.js?v=2"></script><script src="/assets/js/auth.js?v=2"></script><script src="/assets/js/ui.js"></script>
 <script>
-Auth.requireAuth(['customer','owner','admin']);
-UI.pageShell('add', `<section class="page"><div class="container" style="max-width:900px"><div class="card"><div class="card-body">
-  <h1 class="section-title">List a product</h1><p class="section-sub" style="margin-bottom:20px">Add your asset for rental. Admin approval is required before it appears publicly.</p>
+Auth.requireAuth(['customer','owner','admin','user']);
+UI.pageShell('add', `<section class="page"><div class="container" style="max-width:800px"><div class="card"><div class="card-body">
+  <h1 class="section-title">List a product</h1>
+  <p class="section-sub" style="margin-bottom:20px">Add your asset for rental with instant live activation.</p>
   <div id="msg"></div>
   <form id="form">
-    <div class="form-grid"><div class="field"><label>Title</label><input class="input" name="title" required></div><div class="field"><label>Category</label><select class="input" name="category_id" id="category_id"></select></div></div>
-    <div class="field"><label>Description</label><textarea class="input" name="description" rows="4" required></textarea></div>
-    <div class="form-grid"><div class="field"><label>Location</label><input class="input" name="location" required></div><div class="field"><label>Image URL</label><input class="input" name="image" placeholder="https://..."></div></div>
-    <div class="form-grid"><div class="field"><label>Price/day (₹)</label><input class="input" name="price_day" type="number" min="0" required></div><div class="field"><label>Deposit (₹)</label><input class="input" name="deposit" type="number" min="0" required></div></div>
-    <div class="form-grid"><div class="field"><label>Price/hour (₹)</label><input class="input" name="price_hour" type="number" min="0" value="0"></div><div class="field"><label>Price/week (₹)</label><input class="input" name="price_week" type="number" min="0" value="0"></div></div>
-    <button class="btn btn-primary" type="submit">Submit product</button>
+    <div class="form-grid">
+      <div class="field"><label>Title</label><input class="input" name="title" placeholder="e.g. Sony Alpha A7 IV Camera" required></div>
+      <div class="field"><label>Category</label><select class="input" name="category_id" id="category_id"></select></div>
+    </div>
+    <div class="field"><label>Description</label><textarea class="input" name="description" rows="3" placeholder="Describe specs, accessories, condition..." required></textarea></div>
+    
+    <div class="field">
+      <label>Product Photos (Upload Images)</label>
+      <div class="upload-dropzone" id="dropzone">
+        <div style="font-size:28px">📷</div>
+        <div style="font-weight:600;margin-top:4px">Click or drag photos here to upload</div>
+        <div class="text-secondary" style="font-size:12px;margin-top:2px">PNG, JPG, WebP supported</div>
+        <input type="file" id="file-input" accept="image/*" multiple style="display:none">
+      </div>
+      <div class="preview-gallery" id="previews"></div>
+      <div style="margin-top:10px">
+        <span class="text-secondary" style="font-size:12px">Or enter image URL:</span>
+        <input class="input" id="url-input" placeholder="https://..." style="margin-top:4px;font-size:13px">
+      </div>
+    </div>
+
+    <div class="form-grid">
+      <div class="field"><label>Location / City</label><input class="input" name="location" placeholder="e.g. Indiranagar, Bangalore" required></div>
+      <div class="field"><label>Refundable Deposit (₹)</label><input class="input" name="deposit" type="number" min="0" placeholder="2000" required></div>
+    </div>
+
+    <div class="form-grid" style="grid-template-columns:repeat(3, 1fr)">
+      <div class="field"><label>Price/hour (₹)</label><input class="input" name="price_hour" type="number" min="0" value="0"></div>
+      <div class="field"><label>Price/day (₹)</label><input class="input" name="price_day" type="number" min="0" required></div>
+      <div class="field"><label>Price/week (₹)</label><input class="input" name="price_week" type="number" min="0" value="0"></div>
+    </div>
+
+    <div class="field"><label>Rental Usage Rules / Accessories</label><input class="input" name="rules" placeholder="e.g. Return clean, battery charger included"></div>
+
+    <button class="btn btn-primary" style="width:100%" type="submit">Publish Listing Instantly</button>
   </form>
 </div></div></div></section>`);
-(async()=>{const cats=await API.get('/api/categories'); const sel=document.getElementById('category_id'); sel.innerHTML=cats.map(c=>`<option value="${c.id}" data-name="${c.name}">${c.name}</option>`).join('');})();
-document.getElementById('form').onsubmit=async(e)=>{e.preventDefault(); const msg=document.getElementById('msg'); msg.innerHTML='';
- const fd=new FormData(e.target); const payload=Object.fromEntries(fd.entries());
- const sel=document.getElementById('category_id'); payload.category_name=sel.selectedOptions[0]?.dataset.name||''; payload.images=payload.image?[payload.image]:[]; delete payload.image;
- ['price_day','price_hour','price_week','deposit'].forEach(k=>payload[k]=Number(payload[k]||0));
- try{await API.post('/api/products',payload); msg.innerHTML='<div class="alert alert-success">Product submitted. Waiting for admin approval.</div>'; e.target.reset();}
- catch(err){msg.innerHTML=`<div class="alert alert-danger">${err.message}</div>`}
+
+const uploadedImages = [];
+
+const dropzone = document.getElementById('dropzone');
+const fileInput = document.getElementById('file-input');
+const previews = document.getElementById('previews');
+const urlInput = document.getElementById('url-input');
+
+dropzone.onclick = () => fileInput.click();
+dropzone.ondragover = (e) => { e.preventDefault(); dropzone.classList.add('dragover'); };
+dropzone.ondragleave = () => dropzone.classList.remove('dragover');
+dropzone.ondrop = (e) => {
+  e.preventDefault();
+  dropzone.classList.remove('dragover');
+  if (e.dataTransfer.files) handleFiles(e.dataTransfer.files);
+};
+
+fileInput.onchange = (e) => {
+  if (e.target.files) handleFiles(e.target.files);
+};
+
+urlInput.onchange = () => {
+  const url = urlInput.value.trim();
+  if (url) {
+    uploadedImages.push(url);
+    urlInput.value = '';
+    renderPreviews();
+  }
+};
+
+function handleFiles(files) {
+  Array.from(files).forEach(file => {
+    if (!file.type.startsWith('image/')) return;
+    const reader = new FileReader();
+    reader.onload = (e) => {
+      // Compress/resize into clean base64 data URL
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement('canvas');
+        const maxDim = 1000;
+        let w = img.width, h = img.height;
+        if (w > maxDim || h > maxDim) {
+          if (w > h) { h = Math.round((h * maxDim) / w); w = maxDim; }
+          else { w = Math.round((w * maxDim) / h); h = maxDim; }
+        }
+        canvas.width = w; canvas.height = h;
+        const ctx = canvas.getContext('2d');
+        ctx.drawImage(img, 0, 0, w, h);
+        const dataUrl = canvas.toDataURL('image/jpeg', 0.82);
+        uploadedImages.push(dataUrl);
+        renderPreviews();
+      };
+      img.src = e.target.result;
+    };
+    reader.readAsDataURL(file);
+  });
+}
+
+function renderPreviews() {
+  previews.innerHTML = uploadedImages.map((src, idx) => `
+    <div class="preview-thumb">
+      <img src="${src}" alt="Thumb">
+      <button type="button" class="remove-btn" onclick="removeImg(${idx})">✕</button>
+    </div>
+  `).join('');
+}
+
+window.removeImg = (idx) => {
+  uploadedImages.splice(idx, 1);
+  renderPreviews();
+};
+
+(async()=>{
+  const cats = await API.get('/api/categories');
+  const sel = document.getElementById('category_id');
+  sel.innerHTML = cats.map(c => `<option value="${c.id}" data-name="${c.name}">${c.name}</option>`).join('');
+})();
+
+document.getElementById('form').onsubmit = async (e) => {
+  e.preventDefault();
+  const msg = document.getElementById('msg');
+  msg.innerHTML = '';
+  const fd = new FormData(e.target);
+  const payload = Object.fromEntries(fd.entries());
+  const sel = document.getElementById('category_id');
+  payload.category_name = sel.selectedOptions[0]?.dataset.name || '';
+  
+  payload.images = uploadedImages.length ? [...uploadedImages] : ['https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800&q=80'];
+  ['price_day', 'price_hour', 'price_week', 'deposit'].forEach(k => payload[k] = Number(payload[k] || 0));
+  
+  try {
+    const res = await API.post('/api/products', payload);
+    msg.innerHTML = '<div class="alert alert-success">Product published live! <a href="/product-detail.html?id=' + res.id + '">View listing</a></div>';
+    e.target.reset();
+    uploadedImages.length = 0;
+    renderPreviews();
+  } catch (err) {
+    msg.innerHTML = `<div class="alert alert-danger">${err.message}</div>`;
+  }
 };
 </script></body></html>

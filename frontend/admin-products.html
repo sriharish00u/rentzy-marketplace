@@ -1,15 +1,157 @@
 <!DOCTYPE html><html lang="en"><head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Admin Products - Rentzy</title>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Admin Product Governance - Rentzy</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/tokens.css"><link rel="stylesheet" href="/assets/css/base.css"><link rel="stylesheet" href="/assets/css/components.css">
+<style>
+.modal-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.6); display: none; align-items: center; justify-content: center; z-index: 1000; padding: 20px; }
+.modal-card { background: var(--surface); border-radius: 12px; width: 100%; max-width: 720px; max-height: 90vh; overflow-y: auto; padding: 24px; box-shadow: var(--shadow-lg); }
+</style>
 </head><body><div id="app-nav"></div><main id="app-main"></main>
-<script src="/assets/js/api.js?v=2"></script><script src="/assets/js/auth.js?v=2"></script><script src="/assets/js/ui.js"></script>
+
+<div id="prodModal" class="modal-overlay">
+  <div class="modal-card">
+    <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--border);padding-bottom:12px;margin-bottom:16px">
+      <h2 style="font-weight:700;margin:0" id="m-title">Product Governance</h2>
+      <button class="btn btn-outline btn-sm" onclick="closeModal()">✕ Close</button>
+    </div>
+    <div id="modal-content">Loading product dossier...</div>
+  </div>
+</div>
+
+<script src="/assets/js/joyful-loader.js"></script>
+<script src="/assets/js/api.js?v=3"></script><script src="/assets/js/auth.js?v=3"></script><script src="/assets/js/ui.js?v=3"></script>
 <script>
 Auth.requireAuth(['admin']);
-UI.pageShell('products', `<section class="page"><div class="container"><h1 class="section-title">Product approvals</h1><p class="section-sub">Review and approve owner listings.</p>
-<div class="card" style="margin-top:20px"><div class="card-body table-wrap"><table class="table"><thead><tr><th>Product</th><th>Owner</th><th>Category</th><th>Day rate</th><th>Status</th><th>Actions</th></tr></thead><tbody id="rows"></tbody></table></div></div></div></section>`);
-async function load(){try{const items=await API.get('/api/products?status='); document.getElementById('rows').innerHTML=items.map(p=>`<tr><td><div style="font-weight:600">${p.title}</div><div class="text-secondary" style="font-size:12px">${p.location||''}</div></td><td class="mono" style="font-size:12px">${(p.owner_id||'').slice(-8)}</td><td>${p.category_name||''}</td><td class="mono">${UI.fmtINR(p.pricing?.day||0)}</td><td>${UI.badge(p.status)}</td><td style="display:flex;gap:6px"><button class="btn btn-sm btn-primary" onclick="setStatus('${p.id}','approved')">Approve</button><button class="btn btn-sm btn-danger" onclick="setStatus('${p.id}','rejected')">Reject</button></td></tr>`).join('') || '<tr><td colspan="6"><div class="empty">No products.</div></td></tr>';}catch(e){UI.error(document.getElementById('rows'),e)}}
-window.setStatus=async(id,status)=>{await API.patch('/api/products/'+id+'/status',{status}); load();};
-load();
+let allProducts = [];
+
+UI.pageShell('products', `
+<section class="page"><div class="container">
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+    <div>
+      <h1 class="section-title">Product Inventory & Governance</h1>
+      <p class="section-sub">Inspect marketplace listings, trace item owners, audit active renting customers, and manage status or removals.</p>
+    </div>
+    <div style="display:flex;gap:10px">
+      <input type="text" id="prod-filter" placeholder="Filter by title, owner, category..." class="input" style="width:280px" oninput="filterProducts()">
+    </div>
+  </div>
+
+  <div id="alert-zone" style="margin-top:16px"></div>
+
+  <div class="card" style="margin-top:16px"><div class="card-body table-wrap">
+    <table class="table">
+      <thead>
+        <tr>
+          <th>Product</th>
+          <th>Owner / Host</th>
+          <th>Category & Rates</th>
+          <th>Active Rental Status</th>
+          <th>Listing Status</th>
+          <th>Admin Actions</th>
+        </tr>
+      </thead>
+      <tbody id="rows"><tr><td colspan="6"><div class="empty">Loading catalog...</div></td></tr></tbody>
+    </table>
+  </div></div>
+</div></section>`);
+
+async function loadProducts() {
+  try {
+    allProducts = await API.get('/api/products?status=');
+    renderProducts(allProducts);
+  } catch (err) {
+    UI.error(document.getElementById('rows'), err);
+  }
+}
+
+function renderProducts(items) {
+  const rows = document.getElementById('rows');
+  if (!items.length) {
+    rows.innerHTML = '<tr><td colspan="6"><div class="empty">No products found in marketplace.</div></td></tr>';
+    return;
+  }
+  rows.innerHTML = items.map(p => `
+    <tr>
+      <td>
+        <div style="display:flex;gap:12px;align-items:center">
+          <img src="${(p.images && p.images[0]) || 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=120&q=80'}" style="width:48px;height:48px;border-radius:8px;object-fit:cover;flex-shrink:0">
+          <div>
+            <strong>${p.title}</strong><br>
+            <span class="text-secondary" style="font-size:12px">${p.location || 'Location unlisted'}</span>
+          </div>
+        </div>
+      </td>
+      <td>
+        <strong>${p.owner_name || 'Owner ID: ' + (p.owner_id ? p.owner_id.slice(-6) : 'N/A')}</strong><br>
+        <span class="mono text-secondary" style="font-size:12px">${p.owner_email || ''}</span><br>
+        ${p.owner_kyc ? UI.badge(p.owner_kyc) : ''}
+      </td>
+      <td>
+        <span class="badge badge-info">${p.category_name || 'General'}</span><br>
+        <span class="mono font-bold">${UI.fmtINR(p.pricing?.day || 0)}/day</span><br>
+        <span class="text-secondary" style="font-size:11px">Deposit: ${UI.fmtINR(p.deposit || 0)}</span>
+      </td>
+      <td>
+        ${p.active_booking ? `
+          <div style="background:var(--primary-light);padding:6px 10px;border-radius:6px;font-size:12px">
+            <div><strong>Rented by:</strong> ${p.active_booking.customer_name || 'Customer'}</div>
+            <div class="mono" style="font-size:11px;color:var(--primary)">${p.active_booking.tracking_id || p.active_booking.status}</div>
+            <div class="text-secondary" style="font-size:11px">${p.active_booking.start_date} → ${p.active_booking.end_date}</div>
+          </div>
+        ` : `<span class="badge badge-success">Available for rent</span>`}
+      </td>
+      <td>${UI.badge(p.status)}</td>
+      <td>
+        <div style="display:flex;gap:6px;flex-wrap:wrap">
+          <a class="btn btn-sm btn-outline" href="/product-detail.html?id=${p.id}" target="_blank">View</a>
+          ${p.status !== 'approved' ? `<button class="btn btn-sm btn-primary" onclick="setStatus('${p.id}','approved')">Approve</button>` : `<button class="btn btn-sm btn-outline" onclick="setStatus('${p.id}','inactive')">Suspend</button>`}
+          <button class="btn btn-sm btn-danger" onclick="removeProduct('${p.id}', '${p.title.replace(/'/g, "\\'")}')">Remove</button>
+        </div>
+      </td>
+    </tr>
+  `).join('');
+}
+
+function filterProducts() {
+  const q = document.getElementById('prod-filter').value.toLowerCase().trim();
+  if (!q) return renderProducts(allProducts);
+  renderProducts(allProducts.filter(p => 
+    (p.title || '').toLowerCase().includes(q) ||
+    (p.owner_name || '').toLowerCase().includes(q) ||
+    (p.owner_email || '').toLowerCase().includes(q) ||
+    (p.category_name || '').toLowerCase().includes(q)
+  ));
+}
+
+window.setStatus = async (id, status) => {
+  try {
+    await API.patch('/api/products/' + id + '/status', { status });
+    showMsg('Listing status updated to ' + status, 'success');
+    loadProducts();
+  } catch (err) {
+    showMsg(err.message, 'danger');
+  }
+};
+
+window.removeProduct = async (id, title) => {
+  if (!confirm(`Are you sure you want to permanently delete "${title}"?`)) return;
+  try {
+    await API.del('/api/products/' + id);
+    showMsg(`Product "${title}" deleted successfully.`, 'success');
+    loadProducts();
+  } catch (err) {
+    showMsg(err.message, 'danger');
+  }
+};
+
+function showMsg(txt, type) {
+  const z = document.getElementById('alert-zone');
+  z.innerHTML = `<div class="alert alert-${type}">${txt}</div>`;
+  setTimeout(() => z.innerHTML = '', 4000);
+}
+
+function closeModal() { document.getElementById('prodModal').style.display = 'none'; }
+loadProducts();
 </script></body></html>

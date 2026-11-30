@@ -14,7 +14,7 @@
     if (!u) {
       links = `<a href="/index.html" ${active==='index'?'class="active"':''}>Home</a><a href="/search.html" ${active==='search'?'class="active"':''}>Browse</a>`;
     } else if (role === 'admin') {
-      links = `<a href="/admin-dashboard.html" ${active==='dashboard'?'class="active"':''}>Dashboard</a><a href="/admin-users.html" ${active==='users'?'class="active"':''}>KYC & Users</a><a href="/admin-bookings.html" ${active==='bookings'?'class="active"':''}>Bookings</a><a href="/search.html" ${active==='search'?'class="active"':''}>Marketplace</a>`;
+      links = `<a href="/admin-dashboard.html" ${active==='dashboard'?'class="active"':''}>Dashboard</a><a href="/admin-products.html" ${active==='products'?'class="active"':''}>Manage Products</a><a href="/admin-users.html" ${active==='users'?'class="active"':''}>KYC & Users</a><a href="/admin-bookings.html" ${active==='bookings'?'class="active"':''}>Bookings</a><a href="/search.html" ${active==='search'?'class="active"':''}>Marketplace</a>`;
     } else {
       // Unified user: can browse, rent, list products, manage requests, track bookings
       links = `
@@ -29,11 +29,19 @@
     }
     const right = u ? `<span class="text-secondary" style="font-size:13px">${u.name}</span><button class="btn btn-outline btn-sm" onclick="Auth.logout()">Logout</button>` : `<a class="btn btn-outline btn-sm" href="/login.html">Login</a><a class="btn btn-primary btn-sm" href="/register.html">Get Started</a>`;
     document.getElementById('app-nav').innerHTML = `
-      <div class="topbar"><div class="container topbar-inner">
+      <div class="topbar"><div class="container topbar-inner" style="position:relative">
         <a class="brand" href="${u ? (u.role==='admin'?'/admin-dashboard.html':'/owner-dashboard.html') : '/index.html'}"><span class="brand-mark">R</span>Rentzy</a>
-        <nav class="nav">${links}</nav>
+        <button class="mobile-nav-toggle" id="mobileMenuBtn" aria-label="Toggle navigation">☰</button>
+        <nav class="nav" id="mainNav">${links}</nav>
         <div class="nav-actions">${right}</div>
       </div></div>`;
+    const btn = document.getElementById('mobileMenuBtn');
+    if (btn) {
+      btn.onclick = () => {
+        const navEl = document.getElementById('mainNav');
+        if (navEl) navEl.classList.toggle('open');
+      };
+    }
   }
   function pageShell(active, content) { nav(active); document.getElementById('app-main').innerHTML = content; }
   function loading(el, msg='Loading...') { el.innerHTML = `<div class="empty">${msg}</div>`; }

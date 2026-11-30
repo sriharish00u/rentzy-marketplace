@@ -17,14 +17,38 @@ UI.pageShell('register', `<section class="page"><div class="container" style="ma
       <div class="field"><label>Phone</label><input class="input" name="phone" required></div>
     </div>
     <div class="field"><label>Email</label><input class="input" name="email" type="email" required></div>
-    <div class="field"><label>Password</label><input class="input" name="password" type="password" minlength="6" required></div>
-    <button class="btn btn-primary" style="width:100%" type="submit">Create account</button>
+    <div class="field"><label>Password</label><input class="input" name="password" id="password" type="password" minlength="6" required></div>
+    <div class="field"><label>Confirm Password</label><input class="input" name="confirm_password" id="confirm_password" type="password" minlength="6" required>
+      <div id="pwd-match" style="font-size:12px;margin-top:4px"></div>
+    </div>
+    <button class="btn btn-primary" style="width:100%" type="submit" id="submit-btn">Create account</button>
   </form>
   <p class="text-secondary" style="margin-top:16px;font-size:14px">Already have an account? <a href="/login.html">Login</a></p>
 </div></div></div></section>`);
+document.getElementById('password').addEventListener('input', checkPwd);
+document.getElementById('confirm_password').addEventListener('input', checkPwd);
+function checkPwd() {
+  const p = document.getElementById('password').value;
+  const cp = document.getElementById('confirm_password').value;
+  const matchEl = document.getElementById('pwd-match');
+  if (!cp) { matchEl.innerHTML = ''; return true; }
+  if (p === cp) {
+    matchEl.innerHTML = '<span style="color:var(--success)">✓ Passwords match</span>';
+    return true;
+  } else {
+    matchEl.innerHTML = '<span style="color:var(--danger)">✕ Passwords do not match</span>';
+    return false;
+  }
+}
+
 document.getElementById('form').onsubmit = async (e) => {
   e.preventDefault(); const msg=document.getElementById('msg'); msg.innerHTML='';
   const payload=Object.fromEntries(new FormData(e.target).entries());
+  if (payload.password !== payload.confirm_password) {
+    msg.innerHTML = '<div class="alert alert-danger">Passwords do not match. Please re-enter.</div>';
+    return;
+  }
+  delete payload.confirm_password;
   if(!payload.role) payload.role = 'user';
   try{const r=await API.post('/api/auth/register', payload); Auth.setSession(r.access_token,r.user);
     localStorage.setItem('mock_otp', r.mock_otp||''); location.href='/otp.html?email='+encodeURIComponent(payload.email);

@@ -39,7 +39,7 @@ UI.pageShell('dashboard', `
   <div class="grid grid-2" style="margin-top:24px;gap:20px">
     <div class="card"><div class="card-body">
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
-        <h3 style="font-weight:700">Recent Registrations</h3>
+        <h3 style="font-weight:700">Pending Registrations</h3>
         <a href="/admin-users.html" class="btn btn-outline btn-sm">Manage All</a>
       </div>
       <div class="table-wrap">
@@ -92,7 +92,7 @@ async function fetchAdminData() {
         <td><strong>${u.name}</strong><br><span class="mono text-secondary" style="font-size:11px">${u.email}</span></td>
         <td><span class="badge badge-info">${u.role}</span></td>
         <td>${UI.badge(u.kyc_status || 'pending')}</td>
-        <td><a href="/admin-users.html?focus=${u.id}" class="btn btn-outline btn-sm" style="padding:2px 8px;font-size:11px">Review</a></td>
+        <td><button class="btn btn-primary btn-sm" style="padding:2px 8px;font-size:11px" onclick="location.href='/admin-users.html'">Verify</button></td>
       </tr>
     `).join('') || '<tr><td colspan="4"><div class="empty">No users yet</div></td></tr>';
 

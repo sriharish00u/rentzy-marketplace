@@ -68,9 +68,9 @@ async def admin_dashboard(user=Depends(require_roles(ADMIN))):
     async for p in db.payments.find({"status": "paid"}):
         total_revenue += float(p.get("amount", 0))
 
-    # Recent live registrations & transactions
+    # Recent live registrations awaiting KYC verification (only pending)
     recent_users = []
-    async for u in db.users.find().sort("created_at", -1).limit(5):
+    async for u in db.users.find({"kyc_status": "pending", "role": {"$ne": "admin"}}).sort("created_at", -1).limit(6):
         recent_users.append({"id": str(u["_id"]), "name": u.get("name"), "email": u.get("email"), "role": u.get("role"), "kyc_status": u.get("kyc_status"), "blocked": u.get("blocked", False)})
 
     recent_bookings = []

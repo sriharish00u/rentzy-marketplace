@@ -86,8 +86,10 @@ function renderUsers(items) {
       <td>
         <div style="display:flex;gap:6px;flex-wrap:wrap">
           <button class="btn btn-sm btn-primary" onclick="reviewUser('${u.id}')">Audit & Review KYC</button>
-          <button class="btn btn-sm ${u.blocked ? 'btn-outline' : 'btn-danger'}" onclick="toggleBlock('${u.id}', ${!u.blocked})">${u.blocked ? 'Unblock' : 'Block'}</button>
-          <button class="btn btn-sm btn-outline" style="color:var(--danger);border-color:var(--danger)" onclick="deleteUserRole('${u.id}', '${u.name}')">Delete</button>
+          ${u.role !== 'admin' ? `
+            <button class="btn btn-sm ${u.blocked ? 'btn-outline' : 'btn-danger'}" onclick="toggleBlock('${u.id}', ${!u.blocked})">${u.blocked ? 'Unblock' : 'Block'}</button>
+            <button class="btn btn-sm btn-outline" style="color:var(--danger);border-color:var(--danger)" onclick="deleteUserRole('${u.id}', '${u.name}')">Delete</button>
+          ` : `<span class="badge badge-info" style="align-self:center">Protected Admin</span>`}
         </div>
       </td>
     </tr>

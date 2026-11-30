@@ -1,0 +1,2408 @@
+[
+  {
+    "_id": {
+      "$oid": "6b07df614274502caf604a1d"
+    },
+    "title": "Sony Alpha A7 IV Mirrorless Camera Body",
+    "category": "Electronics",
+    "subcategory": "Cameras",
+    "description": "33MP Full-Frame Exmor R CMOS Sensor, 4K 60p 10-Bit Video. Includes 2x 128GB V90 SD cards & 2 batteries.",
+    "daily_rate": 1200.0,
+    "security_deposit": 5000.0,
+    "location": "Bandra West, Mumbai",
+    "city": "Mumbai",
+    "serial_number": "SN-84930219",
+    "accessories": [
+      "2x NP-FZ100 Batteries",
+      "Dual Charger",
+      "Neck Strap",
+      "Hard Protective Case"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
+    ],
+    "is_verified": true,
+    "owner_id": "6b07df604274502caf604a1a",
+    "owner_name": "Rajesh Kumar",
+    "owner_trust_score": 98,
+    "status": "approved",
+    "seed": true,
+    "created_at": {
+      "$date": "2026-11-26T07:27:29.137Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b07df614274502caf604a1e"
+    },
+    "title": "DJI Mini 4 Pro Fly More Combo (4K Drone)",
+    "category": "Electronics",
+    "subcategory": "Drones",
+    "description": "Under 249g ultra-light drone, 4K/60fps HDR True Vertical Shooting, Omnidirectional Obstacle Sensing.",
+    "daily_rate": 1800.0,
+    "security_deposit": 8000.0,
+    "location": "Andheri East, Mumbai",
+    "city": "Mumbai",
+    "serial_number": "SN-DJI94812",
+    "accessories": [
+      "DJI RC 2 Controller",
+      "3x Intelligent Flight Batteries",
+      "Shoulder Bag",
+      "Spare Props"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&w=800&q=80"
+    ],
+    "is_verified": true,
+    "owner_id": "6b07df604274502caf604a1a",
+    "owner_name": "Rajesh Kumar",
+    "owner_trust_score": 98,
+    "status": "approved",
+    "seed": true,
+    "created_at": {
+      "$date": "2026-11-26T07:27:29.137Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b07df614274502caf604a1f"
+    },
+    "title": "Bosch GBH 2-28 F Professional Rotary Hammer Drill",
+    "category": "Tools",
+    "subcategory": "Power Tools",
+    "description": "880W Heavy-duty SDS Plus rotary hammer for masonry and concrete. Includes Quick-change chuck.",
+    "daily_rate": 450.0,
+    "security_deposit": 1500.0,
+    "location": "Dadar, Mumbai",
+    "city": "Mumbai",
+    "serial_number": "SN-BSH7712",
+    "accessories": [
+      "SDS Plus Drill Bit Set",
+      "Depth Stop",
+      "Heavy Duty Case"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=800&q=80"
+    ],
+    "is_verified": true,
+    "owner_id": "6b07df604274502caf604a1a",
+    "owner_name": "Rajesh Kumar",
+    "owner_trust_score": 98,
+    "status": "approved",
+    "seed": true,
+    "created_at": {
+      "$date": "2026-11-26T07:27:29.137Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b07df614274502caf604a20"
+    },
+    "title": "Quechua 4-Person Blackout Camping Tent",
+    "category": "Outdoor",
+    "subcategory": "Camping Gear",
+    "description": "Fresh & Black technology keeping interior 99% dark and cool. Fast pitch 2-minute assembly.",
+    "daily_rate": 600.0,
+    "security_deposit": 2000.0,
+    "location": "Thane West, Mumbai",
+    "city": "Mumbai",
+    "serial_number": "SN-DEC8819",
+    "accessories": [
+      "Ground Sheet",
+      "Pegs & Guy Ropes",
+      "Hand Air Pump"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?auto=format&fit=crop&w=800&q=80"
+    ],
+    "is_verified": true,
+    "owner_id": "6b07df604274502caf604a1a",
+    "owner_name": "Rajesh Kumar",
+    "owner_trust_score": 98,
+    "status": "approved",
+    "seed": true,
+    "created_at": {
+      "$date": "2026-11-26T07:27:29.137Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080815a5253cfc9fa32041"
+    },
+    "title": "Sony FX3 Full-Frame Cinema Camera Kit",
+    "availability": "available",
+    "category_id": "6b08080ba5253cfc9fa32023",
+    "category_name": "Electronics & Gadgets",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 12000,
+    "description": "Cinema line camera with 24-70mm GM II lens, 2x 160GB CFexpress cards, and cage.",
+    "images": [
+      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800&q=80"
+    ],
+    "location": "Indiranagar, Bangalore",
+    "owner_id": "6b0808c4a5253cfc9fa32095",
+    "pricing": {
+      "hour": 350,
+      "day": 2800,
+      "week": 16000,
+      "month": 55000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080815a5253cfc9fa32042"
+    },
+    "title": "Apple MacBook Pro 16\" M3 Max (64GB)",
+    "availability": "available",
+    "category_id": "6b08080ba5253cfc9fa32023",
+    "category_name": "Electronics & Gadgets",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 15000,
+    "description": "Heavy compute workstation for video rendering, 3D modeling and machine learning.",
+    "images": [
+      "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800&q=80"
+    ],
+    "location": "HSR Layout, Bangalore",
+    "owner_id": "6b0808c5a5253cfc9fa32097",
+    "pricing": {
+      "hour": 250,
+      "day": 2000,
+      "week": 11000,
+      "month": 38000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080815a5253cfc9fa32043"
+    },
+    "title": "DJI Mavic 3 Pro Cine Drone with Smart Controller",
+    "availability": "available",
+    "category_id": "6b08080ba5253cfc9fa32023",
+    "category_name": "Electronics & Gadgets",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 14000,
+    "description": "Triple camera Hasselblad optical system with ProRes recording and 43 min flight time.",
+    "images": [
+      "https://images.unsplash.com/photo-1527977966376-1c8408f9f108?w=800&q=80"
+    ],
+    "location": "RS Puram, Coimbatore",
+    "owner_id": "6b0808c6a5253cfc9fa32098",
+    "pricing": {
+      "hour": 400,
+      "day": 3200,
+      "week": 18000,
+      "month": 60000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080815a5253cfc9fa32044"
+    },
+    "title": "Royal Enfield Himalayan 450 (Kamet White)",
+    "availability": "available",
+    "category_id": "6b08080ba5253cfc9fa32024",
+    "category_name": "Bikes",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 5000,
+    "description": "Equipped with touring panniers, crash guards, and GPS phone mount. Fully serviced.",
+    "images": [
+      "https://images.unsplash.com/photo-1558981403-c5f9899a28bc?w=800&q=80"
+    ],
+    "location": "Koramangala, Bangalore",
+    "owner_id": "6b0808c4a5253cfc9fa32095",
+    "pricing": {
+      "hour": 150,
+      "day": 1200,
+      "week": 7000,
+      "month": 22000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080815a5253cfc9fa32045"
+    },
+    "title": "KTM Duke 390 Gen 3 Adventure Setup",
+    "availability": "available",
+    "category_id": "6b08080ba5253cfc9fa32024",
+    "category_name": "Bikes",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 5500,
+    "description": "Dynamic cornering ABS, quickshifter+, and top box. Ideal for weekend mountain circuits.",
+    "images": [
+      "https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?w=800&q=80"
+    ],
+    "location": "Gandhipuram, Coimbatore",
+    "owner_id": "6b0808c5a5253cfc9fa32097",
+    "pricing": {
+      "hour": 160,
+      "day": 1300,
+      "week": 7500,
+      "month": 24000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080815a5253cfc9fa32046"
+    },
+    "title": "Trek Domane AL 4 Disc Road Cycle",
+    "availability": "available",
+    "category_id": "6b08080ba5253cfc9fa32024",
+    "category_name": "Bikes",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 3000,
+    "description": "Lightweight alloy endurance road bike with Shimano Tiagra drivetrain and hydraulic disc brakes.",
+    "images": [
+      "https://images.unsplash.com/photo-1485965120184-e220f721d03e?w=800&q=80"
+    ],
+    "location": "Whitefield, Bangalore",
+    "owner_id": "6b0808c6a5253cfc9fa32098",
+    "pricing": {
+      "hour": 80,
+      "day": 600,
+      "week": 3200,
+      "month": 9500
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080816a5253cfc9fa32047"
+    },
+    "title": "Mahindra Thar 4x4 Hard Top (Automatic)",
+    "availability": "available",
+    "category_id": "6b08080ba5253cfc9fa32025",
+    "category_name": "Cars",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 10000,
+    "description": "Rugged all-terrain lifestyle SUV equipped with off-road tires and Apple CarPlay.",
+    "images": [
+      "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=800&q=80"
+    ],
+    "location": "Indiranagar, Bangalore",
+    "owner_id": "6b0808c4a5253cfc9fa32095",
+    "pricing": {
+      "hour": 450,
+      "day": 3500,
+      "week": 21000,
+      "month": 68000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080816a5253cfc9fa32048"
+    },
+    "title": "Hyundai Ioniq 5 Electric Long Range",
+    "availability": "available",
+    "category_id": "6b08080ba5253cfc9fa32025",
+    "category_name": "Cars",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 15000,
+    "description": "Ultra-fast charging luxury EV with ultra-quiet cabin, panoramic roof, and V2L power.",
+    "images": [
+      "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&q=80"
+    ],
+    "location": "Koramangala, Bangalore",
+    "owner_id": "6b0808c5a5253cfc9fa32097",
+    "pricing": {
+      "hour": 550,
+      "day": 4500,
+      "week": 27000,
+      "month": 88000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080816a5253cfc9fa32049"
+    },
+    "title": "Toyota Innova Crysta ZX 7-Seater Luxury",
+    "availability": "available",
+    "category_id": "6b08080ba5253cfc9fa32025",
+    "category_name": "Cars",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 8000,
+    "description": "Captain seat diesel automatic, rear entertainment screens, ideal for family tours.",
+    "images": [
+      "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?w=800&q=80"
+    ],
+    "location": "Peelamedu, Coimbatore",
+    "owner_id": "6b0808c6a5253cfc9fa32098",
+    "pricing": {
+      "hour": 400,
+      "day": 3200,
+      "week": 19000,
+      "month": 62000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080816a5253cfc9fa3204a"
+    },
+    "title": "Private Sunlit Creative Studio Room",
+    "availability": "available",
+    "category_id": "6b08080ba5253cfc9fa32026",
+    "category_name": "Rooms",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 4000,
+    "description": "Acoustically treated studio room with high-speed 500Mbps fiber, ergonomic desk and attached bath.",
+    "images": [
+      "https://images.unsplash.com/photo-1598928506311-c55ded91a20c?w=800&q=80"
+    ],
+    "location": "Indiranagar, Bangalore",
+    "owner_id": "6b0808c4a5253cfc9fa32095",
+    "pricing": {
+      "hour": 200,
+      "day": 1400,
+      "week": 8000,
+      "month": 26000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080816a5253cfc9fa3204b"
+    },
+    "title": "Executive Day-Use Meeting Suite",
+    "availability": "available",
+    "category_id": "6b08080ba5253cfc9fa32026",
+    "category_name": "Rooms",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 3000,
+    "description": "Air-conditioned meeting room for 8 persons with 4K interactive display and video conference bar.",
+    "images": [
+      "https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80"
+    ],
+    "location": "MG Road, Bangalore",
+    "owner_id": "6b0808c5a5253cfc9fa32097",
+    "pricing": {
+      "hour": 350,
+      "day": 2500,
+      "week": 14000,
+      "month": 45000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080816a5253cfc9fa3204c"
+    },
+    "title": "Cozy Garden-Facing Guest Room",
+    "availability": "available",
+    "category_id": "6b08080ba5253cfc9fa32026",
+    "category_name": "Rooms",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 2500,
+    "description": "Quiet ensuite guest bedroom inside a heritage bungalow with garden access and breakfast inclusion.",
+    "images": [
+      "https://images.unsplash.com/photo-1566665797739-1674de7a421a?w=800&q=80"
+    ],
+    "location": "Race Course, Coimbatore",
+    "owner_id": "6b0808c6a5253cfc9fa32098",
+    "pricing": {
+      "hour": 150,
+      "day": 1100,
+      "week": 6500,
+      "month": 21000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080817a5253cfc9fa3204d"
+    },
+    "title": "Luxury Single Occupancy AC PG Room",
+    "availability": "available",
+    "category_id": "6b08080ca5253cfc9fa32027",
+    "category_name": "PG Accommodations",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 10000,
+    "description": "3 times chef-prepared meals, daily housekeeping, 1Gbps WiFi, biometric access, and gym.",
+    "images": [
+      "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?w=800&q=80"
+    ],
+    "location": "Electronic City Phase 1, Bangalore",
+    "owner_id": "6b0808c4a5253cfc9fa32095",
+    "pricing": {
+      "hour": 0,
+      "day": 900,
+      "week": 5500,
+      "month": 18500
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080817a5253cfc9fa3204e"
+    },
+    "title": "Premium Twin-Sharing Coliving Pod",
+    "availability": "available",
+    "category_id": "6b08080ca5253cfc9fa32027",
+    "category_name": "PG Accommodations",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 8000,
+    "description": "Individual study desks, private wardrobes, power backup, gaming lounge, and laundry.",
+    "images": [
+      "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?w=800&q=80"
+    ],
+    "location": "Koramangala 4th Block, Bangalore",
+    "owner_id": "6b0808c5a5253cfc9fa32097",
+    "pricing": {
+      "hour": 0,
+      "day": 650,
+      "week": 4000,
+      "month": 13500
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080817a5253cfc9fa3204f"
+    },
+    "title": "Student & Professional PG Suite",
+    "availability": "available",
+    "category_id": "6b08080ca5253cfc9fa32027",
+    "category_name": "PG Accommodations",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 6000,
+    "description": "Fully furnished room close to tech parks with food, hot water, and secure parking.",
+    "images": [
+      "https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?w=800&q=80"
+    ],
+    "location": "Saravanampatti, Coimbatore",
+    "owner_id": "6b0808c6a5253cfc9fa32098",
+    "pricing": {
+      "hour": 0,
+      "day": 500,
+      "week": 3200,
+      "month": 10500
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080817a5253cfc9fa32050"
+    },
+    "title": "3BHK Independent Luxury Villa with Lawn",
+    "availability": "available",
+    "category_id": "6b08080ca5253cfc9fa32028",
+    "category_name": "Houses",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 30000,
+    "description": "Gated society villa with private manicured lawn, modular kitchen, solar backup, and covered parking.",
+    "images": [
+      "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=800&q=80"
+    ],
+    "location": "Sarjapur Road, Bangalore",
+    "owner_id": "6b0808c4a5253cfc9fa32095",
+    "pricing": {
+      "hour": 0,
+      "day": 4000,
+      "week": 24000,
+      "month": 75000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080817a5253cfc9fa32051"
+    },
+    "title": "Heritage Chettinad Courtyard Home",
+    "availability": "available",
+    "category_id": "6b08080ca5253cfc9fa32028",
+    "category_name": "Houses",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 25000,
+    "description": "Traditional heritage house for photo/film shoots, corporate offsites, and long family retreats.",
+    "images": [
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&q=80"
+    ],
+    "location": "Pollachi Road, Coimbatore",
+    "owner_id": "6b0808c5a5253cfc9fa32097",
+    "pricing": {
+      "hour": 600,
+      "day": 5500,
+      "week": 32000,
+      "month": 95000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080818a5253cfc9fa32052"
+    },
+    "title": "2BHK Modern Bungalow with Terrace Lounge",
+    "availability": "available",
+    "category_id": "6b08080ca5253cfc9fa32028",
+    "category_name": "Houses",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 20000,
+    "description": "Spacious living with private terrace garden, modular fittings, and 24/7 security guard.",
+    "images": [
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80"
+    ],
+    "location": "Vadavalli, Coimbatore",
+    "owner_id": "6b0808c6a5253cfc9fa32098",
+    "pricing": {
+      "hour": 0,
+      "day": 2600,
+      "week": 16000,
+      "month": 48000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080818a5253cfc9fa32053"
+    },
+    "title": "2BHK Fully Furnished High-Rise Flat",
+    "availability": "available",
+    "category_id": "6b08080ca5253cfc9fa32029",
+    "category_name": "Apartments",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 25000,
+    "description": "24th floor panoramic city skyline view, infinity swimming pool access, clubhouse and tennis court.",
+    "images": [
+      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80"
+    ],
+    "location": "Bellandur, Bangalore",
+    "owner_id": "6b0808c4a5253cfc9fa32095",
+    "pricing": {
+      "hour": 0,
+      "day": 2800,
+      "week": 17000,
+      "month": 52000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080818a5253cfc9fa32054"
+    },
+    "title": "1BHK Scandinavian Loft Apartment",
+    "availability": "available",
+    "category_id": "6b08080ca5253cfc9fa32029",
+    "category_name": "Apartments",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 18000,
+    "description": "Minimalist designer loft with smart lighting, dishwasher, home theatre, and balcony greenery.",
+    "images": [
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&q=80"
+    ],
+    "location": "Indiranagar, Bangalore",
+    "owner_id": "6b0808c5a5253cfc9fa32097",
+    "pricing": {
+      "hour": 250,
+      "day": 2200,
+      "week": 13500,
+      "month": 42000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080818a5253cfc9fa32055"
+    },
+    "title": "3BHK Executive Flat near Tidal Park",
+    "availability": "available",
+    "category_id": "6b08080ca5253cfc9fa32029",
+    "category_name": "Apartments",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 20000,
+    "description": "Gated community with gym, piped gas, standby generator, and dedicated two-car parking.",
+    "images": [
+      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&q=80"
+    ],
+    "location": "Avinashi Road, Coimbatore",
+    "owner_id": "6b0808c6a5253cfc9fa32098",
+    "pricing": {
+      "hour": 0,
+      "day": 2400,
+      "week": 15000,
+      "month": 44000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080818a5253cfc9fa32056"
+    },
+    "title": "1.5 Acre Gated Event Lawn & Open Space",
+    "availability": "available",
+    "category_id": "6b08080ca5253cfc9fa3202a",
+    "category_name": "Land",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 25000,
+    "description": "Level ground with perimeter lighting, 3-phase power grid connection, and parking for 120 cars.",
+    "images": [
+      "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800&q=80"
+    ],
+    "location": "Yelahanka, Bangalore",
+    "owner_id": "6b0808c4a5253cfc9fa32095",
+    "pricing": {
+      "hour": 1500,
+      "day": 12000,
+      "week": 65000,
+      "month": 220000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080818a5253cfc9fa32057"
+    },
+    "title": "5000 Sq.Ft Commercial Exhibition Plot",
+    "availability": "available",
+    "category_id": "6b08080ca5253cfc9fa3202a",
+    "category_name": "Land",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 20000,
+    "description": "Direct main road frontage plot suitable for seasonal popups, vehicle expos, and retail stalls.",
+    "images": [
+      "https://images.unsplash.com/photo-1628624747186-a941c476b7ef?w=800&q=80"
+    ],
+    "location": "Avinashi Road, Coimbatore",
+    "owner_id": "6b0808c5a5253cfc9fa32097",
+    "pricing": {
+      "hour": 1000,
+      "day": 8000,
+      "week": 45000,
+      "month": 150000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080818a5253cfc9fa32058"
+    },
+    "title": "Open Farm Plot for Camping & Film Sets",
+    "availability": "available",
+    "category_id": "6b08080ca5253cfc9fa3202a",
+    "category_name": "Land",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 15000,
+    "description": "Rustic agricultural scenic land with water source, coconut groves, and mountain view backdrop.",
+    "images": [
+      "https://images.unsplash.com/photo-1500076656116-558758c991c1?w=800&q=80"
+    ],
+    "location": "Pollachi, Coimbatore",
+    "owner_id": "6b0808c6a5253cfc9fa32098",
+    "pricing": {
+      "hour": 800,
+      "day": 6000,
+      "week": 32000,
+      "month": 100000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080819a5253cfc9fa32059"
+    },
+    "title": "JBL VRX Line Array Concert Sound System",
+    "availability": "available",
+    "category_id": "6b08080ca5253cfc9fa3202b",
+    "category_name": "Event & Party Equipment",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 15000,
+    "description": "Complete dual line array with subwoofers, digital mixer, and Shure wireless microphones.",
+    "images": [
+      "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=800&q=80"
+    ],
+    "location": "Koramangala, Bangalore",
+    "owner_id": "6b0808c4a5253cfc9fa32095",
+    "pricing": {
+      "hour": 800,
+      "day": 6500,
+      "week": 35000,
+      "month": 110000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080819a5253cfc9fa3205a"
+    },
+    "title": "Full Stage DMX Moving Head Lighting Rig",
+    "availability": "available",
+    "category_id": "6b08080ca5253cfc9fa3202b",
+    "category_name": "Event & Party Equipment",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 10000,
+    "description": "12x LED pars, 4x beam moving heads, haze machine, and wireless DMX controller board.",
+    "images": [
+      "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=800&q=80"
+    ],
+    "location": "Indiranagar, Bangalore",
+    "owner_id": "6b0808c5a5253cfc9fa32097",
+    "pricing": {
+      "hour": 600,
+      "day": 4500,
+      "week": 24000,
+      "month": 80000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080819a5253cfc9fa3205b"
+    },
+    "title": "Inflatable 20ft Outdoor Cinema Projector & Screen",
+    "availability": "available",
+    "category_id": "6b08080ca5253cfc9fa3202b",
+    "category_name": "Event & Party Equipment",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 7000,
+    "description": "High lumen laser projector, giant blower screen, and surround Bluetooth sound tower.",
+    "images": [
+      "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&q=80"
+    ],
+    "location": "RS Puram, Coimbatore",
+    "owner_id": "6b0808c6a5253cfc9fa32098",
+    "pricing": {
+      "hour": 400,
+      "day": 3000,
+      "week": 16000,
+      "month": 50000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080819a5253cfc9fa3205c"
+    },
+    "title": "NordicTrack Commercial Treadmill 2450",
+    "availability": "available",
+    "category_id": "6b08080da5253cfc9fa3202c",
+    "category_name": "Sports & Fitness Equipment",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 6000,
+    "description": "Interactive touchscreen with auto-incline, decline, and commercial grade shock absorption.",
+    "images": [
+      "https://images.unsplash.com/photo-1538805060514-97d9cc17730c?w=800&q=80"
+    ],
+    "location": "Whitefield, Bangalore",
+    "owner_id": "6b0808c4a5253cfc9fa32095",
+    "pricing": {
+      "hour": 0,
+      "day": 1200,
+      "week": 5500,
+      "month": 16000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080819a5253cfc9fa3205d"
+    },
+    "title": "Olympic Barbell & Bumper Plate Set (150kg)",
+    "availability": "available",
+    "category_id": "6b08080da5253cfc9fa3202c",
+    "category_name": "Sports & Fitness Equipment",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 4000,
+    "description": "Hard chrome needle-bearing bar, heavy duty rubber plates, squat stand, and locking collars.",
+    "images": [
+      "https://images.unsplash.com/photo-1584735935682-2f2b69dff9d2?w=800&q=80"
+    ],
+    "location": "HSR Layout, Bangalore",
+    "owner_id": "6b0808c5a5253cfc9fa32097",
+    "pricing": {
+      "hour": 100,
+      "day": 700,
+      "week": 3200,
+      "month": 9000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080819a5253cfc9fa3205e"
+    },
+    "title": "Concept2 Model D PM5 Indoor Rower",
+    "availability": "available",
+    "category_id": "6b08080da5253cfc9fa3202c",
+    "category_name": "Sports & Fitness Equipment",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 5000,
+    "description": "The gold standard air resistance rowing machine with performance monitor and Bluetooth sync.",
+    "images": [
+      "https://images.unsplash.com/photo-1517838277536-f5f99be501cd?w=800&q=80"
+    ],
+    "location": "Gandhipuram, Coimbatore",
+    "owner_id": "6b0808c6a5253cfc9fa32098",
+    "pricing": {
+      "hour": 0,
+      "day": 900,
+      "week": 4200,
+      "month": 12500
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080819a5253cfc9fa3205f"
+    },
+    "title": "Quechua 4-Person Blackout Air Tent + Camp Cots",
+    "availability": "available",
+    "category_id": "6b08080da5253cfc9fa3202d",
+    "category_name": "Travel & Camping Gear",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 3000,
+    "description": "Fresh & Black inflatable tent, 2 foldable camping beds, lantern, and pump.",
+    "images": [
+      "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=800&q=80"
+    ],
+    "location": "Koramangala, Bangalore",
+    "owner_id": "6b0808c4a5253cfc9fa32095",
+    "pricing": {
+      "hour": 100,
+      "day": 750,
+      "week": 3800,
+      "month": 11000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080819a5253cfc9fa32060"
+    },
+    "title": "EcoFlow River 2 Max Portable Power Station 512Wh",
+    "availability": "available",
+    "category_id": "6b08080da5253cfc9fa3202d",
+    "category_name": "Travel & Camping Gear",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 5000,
+    "description": "Powers laptops, cameras, mini coolers, and lights during wilderness off-grid trips.",
+    "images": [
+      "https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?w=800&q=80"
+    ],
+    "location": "Indiranagar, Bangalore",
+    "owner_id": "6b0808c5a5253cfc9fa32097",
+    "pricing": {
+      "hour": 120,
+      "day": 950,
+      "week": 5000,
+      "month": 15000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080819a5253cfc9fa32061"
+    },
+    "title": "Thule Motion XT XL Rooftop Cargo Box",
+    "availability": "available",
+    "category_id": "6b08080da5253cfc9fa3202d",
+    "category_name": "Travel & Camping Gear",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 4000,
+    "description": "500L aerodynamic roof box with universal crossbar mount for long road expeditions.",
+    "images": [
+      "https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?w=800&q=80"
+    ],
+    "location": "Race Course, Coimbatore",
+    "owner_id": "6b0808c6a5253cfc9fa32098",
+    "pricing": {
+      "hour": 80,
+      "day": 650,
+      "week": 3400,
+      "month": 9800
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080819a5253cfc9fa32062"
+    },
+    "title": "Herman Miller Aeron Ergonomic Task Chair",
+    "availability": "available",
+    "category_id": "6b0808bfa5253cfc9fa32092",
+    "category_name": "Furniture",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 5000,
+    "description": "Fully adjustable posturefit SL back support chair in graphite finish, size B.",
+    "images": [
+      "https://images.unsplash.com/photo-1580481077195-c3a821a506cb?w=800&q=80"
+    ],
+    "location": "HSR Layout, Bangalore",
+    "owner_id": "6b0808c4a5253cfc9fa32095",
+    "pricing": {
+      "hour": 50,
+      "day": 400,
+      "week": 2200,
+      "month": 6800
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080819a5253cfc9fa32063"
+    },
+    "title": "Solid Sheesham Wood 6-Seater Dining Suite",
+    "availability": "available",
+    "category_id": "6b0808bfa5253cfc9fa32092",
+    "category_name": "Furniture",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 6000,
+    "description": "Handcrafted dining table with cushioned chairs and bench for staging and dining.",
+    "images": [
+      "https://images.unsplash.com/photo-1617806118233-18e1de247200?w=800&q=80"
+    ],
+    "location": "Koramangala, Bangalore",
+    "owner_id": "6b0808c5a5253cfc9fa32097",
+    "pricing": {
+      "hour": 0,
+      "day": 900,
+      "week": 4500,
+      "month": 13000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080819a5253cfc9fa32064"
+    },
+    "title": "Modern L-Shape Reversible Velvet Sofa",
+    "availability": "available",
+    "category_id": "6b0808bfa5253cfc9fa32092",
+    "category_name": "Furniture",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 5500,
+    "description": "Deep seated luxury corner sofa in emerald green velvet with accent throw cushions.",
+    "images": [
+      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800&q=80"
+    ],
+    "location": "Saibaba Colony, Coimbatore",
+    "owner_id": "6b0808c6a5253cfc9fa32098",
+    "pricing": {
+      "hour": 0,
+      "day": 850,
+      "week": 4200,
+      "month": 12000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080819a5253cfc9fa32065"
+    },
+    "title": "LG 594L Side-by-Side Inverter Refrigerator",
+    "availability": "available",
+    "category_id": "6b08080da5253cfc9fa3202e",
+    "category_name": "Home Appliances",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 6000,
+    "description": "Multi air flow with smart diagnosis, water dispenser, and ultra-quiet compressor.",
+    "images": [
+      "https://images.unsplash.com/photo-1584269600464-37b1b58a9fe7?w=800&q=80"
+    ],
+    "location": "Bellandur, Bangalore",
+    "owner_id": "6b0808c4a5253cfc9fa32095",
+    "pricing": {
+      "hour": 0,
+      "day": 800,
+      "week": 4000,
+      "month": 11500
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08081aa5253cfc9fa32066"
+    },
+    "title": "Dyson V12 Detect Slim Cordless Vacuum",
+    "availability": "available",
+    "category_id": "6b08080da5253cfc9fa3202e",
+    "category_name": "Home Appliances",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 4000,
+    "description": "Laser dust detection, HEPA filtration, and multiple motorized brush heads.",
+    "images": [
+      "https://images.unsplash.com/photo-1558317374-067fb5f30001?w=800&q=80"
+    ],
+    "location": "Indiranagar, Bangalore",
+    "owner_id": "6b0808c5a5253cfc9fa32097",
+    "pricing": {
+      "hour": 70,
+      "day": 500,
+      "week": 2600,
+      "month": 7500
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08081aa5253cfc9fa32067"
+    },
+    "title": "Bosch 8kg Front Load Washing Machine",
+    "availability": "available",
+    "category_id": "6b08080da5253cfc9fa3202e",
+    "category_name": "Home Appliances",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 5000,
+    "description": "EcoSilence drive, anti-vibration design, and 1400 RPM spin speed for fast drying.",
+    "images": [
+      "https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?w=800&q=80"
+    ],
+    "location": "RS Puram, Coimbatore",
+    "owner_id": "6b0808c6a5253cfc9fa32098",
+    "pricing": {
+      "hour": 0,
+      "day": 650,
+      "week": 3300,
+      "month": 9500
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08081aa5253cfc9fa32068"
+    },
+    "title": "DeWalt 20V Max XR Brushless Combo Tool Kit",
+    "availability": "available",
+    "category_id": "6b0808bfa5253cfc9fa32093",
+    "category_name": "Tools",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 3000,
+    "description": "Hammer drill, impact driver, circular saw, reciprocating saw, 2x 5Ah batteries.",
+    "images": [
+      "https://images.unsplash.com/photo-1504148455328-c376907d081c?w=800&q=80"
+    ],
+    "location": "Peenya Industrial Area, Bangalore",
+    "owner_id": "6b0808c4a5253cfc9fa32095",
+    "pricing": {
+      "hour": 80,
+      "day": 600,
+      "week": 2800,
+      "month": 8200
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08081aa5253cfc9fa32069"
+    },
+    "title": "Makita Rotary Demolition Breaker Hammer (1500W)",
+    "availability": "available",
+    "category_id": "6b0808bfa5253cfc9fa32093",
+    "category_name": "Tools",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 4000,
+    "description": "Anti-vibration technology concrete chipping hammer with SDS-Max chisels included.",
+    "images": [
+      "https://images.unsplash.com/photo-1581147036324-c17ac41dfa6c?w=800&q=80"
+    ],
+    "location": "Gandhipuram, Coimbatore",
+    "owner_id": "6b0808c5a5253cfc9fa32097",
+    "pricing": {
+      "hour": 120,
+      "day": 850,
+      "week": 4200,
+      "month": 12500
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08081aa5253cfc9fa3206a"
+    },
+    "title": "Fluke 87V Industrial Digital Multimeter + Clamp",
+    "availability": "available",
+    "category_id": "6b0808bfa5253cfc9fa32093",
+    "category_name": "Tools",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 2500,
+    "description": "True-RMS accuracy meter for industrial electronics, HVAC, and power diagnostics.",
+    "images": [
+      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=800&q=80"
+    ],
+    "location": "Whitefield, Bangalore",
+    "owner_id": "6b0808c6a5253cfc9fa32098",
+    "pricing": {
+      "hour": 60,
+      "day": 450,
+      "week": 2200,
+      "month": 6500
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08081aa5253cfc9fa3206b"
+    },
+    "title": "Honda Petrol Concrete Vibrator + Screed Machine",
+    "availability": "available",
+    "category_id": "6b08080ea5253cfc9fa3202f",
+    "category_name": "Construction Equipment",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 5000,
+    "description": "High frequency 4-stroke engine vibrator needle for high density slab casting.",
+    "images": [
+      "https://images.unsplash.com/photo-1581094288338-2314dddb7ece?w=800&q=80"
+    ],
+    "location": "Hosur Road, Bangalore",
+    "owner_id": "6b0808c4a5253cfc9fa32095",
+    "pricing": {
+      "hour": 150,
+      "day": 1100,
+      "week": 5500,
+      "month": 17000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08081aa5253cfc9fa3206c"
+    },
+    "title": "Mini Excavator Digging & Trenching Machine",
+    "availability": "available",
+    "category_id": "6b08080ea5253cfc9fa3202f",
+    "category_name": "Construction Equipment",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 20000,
+    "description": "1.8 ton compact excavator with canopy, rubber tracks, and trenching bucket.",
+    "images": [
+      "https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?w=800&q=80"
+    ],
+    "location": "Thudiyalur, Coimbatore",
+    "owner_id": "6b0808c5a5253cfc9fa32097",
+    "pricing": {
+      "hour": 800,
+      "day": 6000,
+      "week": 32000,
+      "month": 110000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08081aa5253cfc9fa3206d"
+    },
+    "title": "Modular Heavy-Duty Steel Scaffolding Set (500 Sq.Ft)",
+    "availability": "available",
+    "category_id": "6b08080ea5253cfc9fa3202f",
+    "category_name": "Construction Equipment",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 8000,
+    "description": "H-frames, cross braces, adjustable base jacks, and walk boards for multistory work.",
+    "images": [
+      "https://images.unsplash.com/photo-1541888946425-d0fbb186c5f8?w=800&q=80"
+    ],
+    "location": "Peelamedu, Coimbatore",
+    "owner_id": "6b0808c6a5253cfc9fa32098",
+    "pricing": {
+      "hour": 0,
+      "day": 1500,
+      "week": 8000,
+      "month": 24000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08081aa5253cfc9fa3206e"
+    },
+    "title": "Sabyasachi Heritage Crimson Bridal Lehenga",
+    "availability": "available",
+    "category_id": "6b08080ea5253cfc9fa32030",
+    "category_name": "Fashion & Occasion Wear",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 12000,
+    "description": "Hand-embroidered zardozi silk bridal lehenga with twin dupattas and preservation case.",
+    "images": [
+      "https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=800&q=80"
+    ],
+    "location": "Indiranagar, Bangalore",
+    "owner_id": "6b0808c4a5253cfc9fa32095",
+    "pricing": {
+      "hour": 0,
+      "day": 4500,
+      "week": 18000,
+      "month": 45000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08081aa5253cfc9fa3206f"
+    },
+    "title": "Raymond Made-to-Measure Midnight Tuxedo",
+    "availability": "available",
+    "category_id": "6b08080ea5253cfc9fa32030",
+    "category_name": "Fashion & Occasion Wear",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 5000,
+    "description": "Pure Italian wool peak lapel tuxedo with pleated bib shirt, cufflinks and bow tie.",
+    "images": [
+      "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=800&q=80"
+    ],
+    "location": "Koramangala, Bangalore",
+    "owner_id": "6b0808c5a5253cfc9fa32097",
+    "pricing": {
+      "hour": 0,
+      "day": 1800,
+      "week": 7500,
+      "month": 18000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08081aa5253cfc9fa32070"
+    },
+    "title": "Kanchipuram Pure Silk Bridal Saree (Gold Zari)",
+    "availability": "available",
+    "category_id": "6b08080ea5253cfc9fa32030",
+    "category_name": "Fashion & Occasion Wear",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 4500,
+    "description": "Traditional handloom silk with rich pallu and contrasting designer embroidered blouse.",
+    "images": [
+      "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?w=800&q=80"
+    ],
+    "location": "RS Puram, Coimbatore",
+    "owner_id": "6b0808c6a5253cfc9fa32098",
+    "pricing": {
+      "hour": 0,
+      "day": 1500,
+      "week": 6000,
+      "month": 15000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08081ba5253cfc9fa32071"
+    },
+    "title": "Sony PlayStation 5 Pro + 2 DualSense Controllers",
+    "availability": "available",
+    "category_id": "6b08080ea5253cfc9fa32031",
+    "category_name": "Gaming Equipment",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 5000,
+    "description": "1TB SSD PS5 Pro bundled with FC 25, God of War Ragnarok, and charging dock.",
+    "images": [
+      "https://images.unsplash.com/photo-1606813907291-d86efa9b94db?w=800&q=80"
+    ],
+    "location": "Koramangala, Bangalore",
+    "owner_id": "6b0808c4a5253cfc9fa32095",
+    "pricing": {
+      "hour": 90,
+      "day": 650,
+      "week": 3400,
+      "month": 9800
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08081ba5253cfc9fa32072"
+    },
+    "title": "Meta Quest 3 VR Headset (512GB) Bundle",
+    "availability": "available",
+    "category_id": "6b08080ea5253cfc9fa32031",
+    "category_name": "Gaming Equipment",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 5500,
+    "description": "High-res mixed reality headset with Touch Plus controllers and Elite battery strap.",
+    "images": [
+      "https://images.unsplash.com/photo-1622979135225-d2ba269bc1df?w=800&q=80"
+    ],
+    "location": "HSR Layout, Bangalore",
+    "owner_id": "6b0808c5a5253cfc9fa32097",
+    "pricing": {
+      "hour": 100,
+      "day": 750,
+      "week": 3800,
+      "month": 11000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08081ba5253cfc9fa32073"
+    },
+    "title": "Fanatec Gran Turismo DD Pro Racing Wheel Rig",
+    "availability": "available",
+    "category_id": "6b08080ea5253cfc9fa32031",
+    "category_name": "Gaming Equipment",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 7000,
+    "description": "Direct drive force feedback wheel, load cell pedals, and foldable GT cockpit frame.",
+    "images": [
+      "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800&q=80"
+    ],
+    "location": "Peelamedu, Coimbatore",
+    "owner_id": "6b0808c6a5253cfc9fa32098",
+    "pricing": {
+      "hour": 150,
+      "day": 1200,
+      "week": 6500,
+      "month": 19000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08081ba5253cfc9fa32074"
+    },
+    "title": "Kirloskar 25 kVA Silent Diesel Generator",
+    "availability": "available",
+    "category_id": "6b08080fa5253cfc9fa32032",
+    "category_name": "Industrial Machinery",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 12000,
+    "description": "Soundproof acoustic canopy with AMF panel, fuel efficient and continuous duty rated.",
+    "images": [
+      "https://images.unsplash.com/photo-1581092335397-9583fe92d232?w=800&q=80"
+    ],
+    "location": "Peenya, Bangalore",
+    "owner_id": "6b0808c4a5253cfc9fa32095",
+    "pricing": {
+      "hour": 350,
+      "day": 2600,
+      "week": 14000,
+      "month": 45000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08081ba5253cfc9fa32075"
+    },
+    "title": "Godrej 2.5 Ton Hydraulic Pallet Hand Truck",
+    "availability": "available",
+    "category_id": "6b08080fa5253cfc9fa32032",
+    "category_name": "Industrial Machinery",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 3000,
+    "description": "Tandem polyurethane rollers, heavy duty steel chassis for warehouse freight handling.",
+    "images": [
+      "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=800&q=80"
+    ],
+    "location": "Gandhipuram, Coimbatore",
+    "owner_id": "6b0808c5a5253cfc9fa32097",
+    "pricing": {
+      "hour": 70,
+      "day": 500,
+      "week": 2500,
+      "month": 7500
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08081ba5253cfc9fa32076"
+    },
+    "title": "Ingersoll Rand Two-Stage Industrial Air Compressor",
+    "availability": "available",
+    "category_id": "6b08080fa5253cfc9fa32032",
+    "category_name": "Industrial Machinery",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 6000,
+    "description": "10 HP motor with 300L air receiver tank, continuous 175 PSI pressure output.",
+    "images": [
+      "https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?w=800&q=80"
+    ],
+    "location": "Peelamedu, Coimbatore",
+    "owner_id": "6b0808c6a5253cfc9fa32098",
+    "pricing": {
+      "hour": 180,
+      "day": 1300,
+      "week": 6800,
+      "month": 22000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08081ba5253cfc9fa32077"
+    },
+    "title": "Stihl FS 120 Petrol Brushcutter & Trimmer",
+    "availability": "available",
+    "category_id": "6b08080fa5253cfc9fa32033",
+    "category_name": "Gardening Tools",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 2500,
+    "description": "High power 2-stroke grass cutter with metal blade and nylon head for estate maintenance.",
+    "images": [
+      "https://images.unsplash.com/photo-1592417817098-8f3d6ef23a23?w=800&q=80"
+    ],
+    "location": "Whitefield, Bangalore",
+    "owner_id": "6b0808c4a5253cfc9fa32095",
+    "pricing": {
+      "hour": 70,
+      "day": 500,
+      "week": 2400,
+      "month": 7000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08081ba5253cfc9fa32078"
+    },
+    "title": "Karcher K7 Premium Smart Control Pressure Washer",
+    "availability": "available",
+    "category_id": "6b08080fa5253cfc9fa32033",
+    "category_name": "Gardening Tools",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 3000,
+    "description": "180 bar water jet cleaner with surface cleaner attachment for patios and exterior walls.",
+    "images": [
+      "https://images.unsplash.com/photo-1617806118233-18e1de247200?w=800&q=80"
+    ],
+    "location": "Koramangala, Bangalore",
+    "owner_id": "6b0808c5a5253cfc9fa32097",
+    "pricing": {
+      "hour": 80,
+      "day": 600,
+      "week": 2900,
+      "month": 8500
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08081ca5253cfc9fa32079"
+    },
+    "title": "Honda Self-Propelled Rotary Lawn Mower",
+    "availability": "available",
+    "category_id": "6b08080fa5253cfc9fa32033",
+    "category_name": "Gardening Tools",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 3500,
+    "description": "Twin blade steel deck lawn mower with grass collection bag and 7 height adjustments.",
+    "images": [
+      "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=800&q=80"
+    ],
+    "location": "Race Course, Coimbatore",
+    "owner_id": "6b0808c6a5253cfc9fa32098",
+    "pricing": {
+      "hour": 90,
+      "day": 700,
+      "week": 3400,
+      "month": 9800
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08081ca5253cfc9fa3207a"
+    },
+    "title": "Aputure 600d Pro LED Studio Light + Dome III",
+    "availability": "available",
+    "category_id": "6b08080fa5253cfc9fa32034",
+    "category_name": "Content Creation Equipment",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 6000,
+    "description": "Daylight balanced 600W COB light with wireless Sidus Link control and c-stand.",
+    "images": [
+      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800&q=80"
+    ],
+    "location": "Indiranagar, Bangalore",
+    "owner_id": "6b0808c4a5253cfc9fa32095",
+    "pricing": {
+      "hour": 150,
+      "day": 1200,
+      "week": 6500,
+      "month": 21000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08081ca5253cfc9fa3207b"
+    },
+    "title": "Rode RodeCaster Pro II Integrated Podcast Studio",
+    "availability": "available",
+    "category_id": "6b08080fa5253cfc9fa32034",
+    "category_name": "Content Creation Equipment",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 4000,
+    "description": "4 mic inputs, revolution preamps, SMART pads, and multitrack USB recording.",
+    "images": [
+      "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?w=800&q=80"
+    ],
+    "location": "HSR Layout, Bangalore",
+    "owner_id": "6b0808c5a5253cfc9fa32097",
+    "pricing": {
+      "hour": 100,
+      "day": 800,
+      "week": 4200,
+      "month": 12500
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08081ca5253cfc9fa3207c"
+    },
+    "title": "DJI RS 3 Pro 3-Axis Gimbal Stabilizer",
+    "availability": "available",
+    "category_id": "6b08080fa5253cfc9fa32034",
+    "category_name": "Content Creation Equipment",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 3500,
+    "description": "Carbon fiber arms, automated axis locks, and LiDAR autofocus compatibility.",
+    "images": [
+      "https://images.unsplash.com/photo-1533750349088-cd871a92f312?w=800&q=80"
+    ],
+    "location": "RS Puram, Coimbatore",
+    "owner_id": "6b0808c6a5253cfc9fa32098",
+    "pricing": {
+      "hour": 90,
+      "day": 700,
+      "week": 3600,
+      "month": 11000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08081ca5253cfc9fa3207d"
+    },
+    "title": "Canon imageRUNNER ADVANCE Heavy Duty Multi-Copier",
+    "availability": "available",
+    "category_id": "6b08080fa5253cfc9fa32035",
+    "category_name": "Office & Business Equipment",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 8000,
+    "description": "High speed color laser print, copy, scan, duplexing, and network enterprise security.",
+    "images": [
+      "https://images.unsplash.com/photo-1562774053-701939374585?w=800&q=80"
+    ],
+    "location": "MG Road, Bangalore",
+    "owner_id": "6b0808c4a5253cfc9fa32095",
+    "pricing": {
+      "hour": 0,
+      "day": 1500,
+      "week": 7500,
+      "month": 22000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08081ca5253cfc9fa3207e"
+    },
+    "title": "BenQ 4K HDR High Brightness Conference Room Projector",
+    "availability": "available",
+    "category_id": "6b08080fa5253cfc9fa32035",
+    "category_name": "Office & Business Equipment",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 4500,
+    "description": "4000 ANSI lumens, wireless projection casting, and low-latency presentation mode.",
+    "images": [
+      "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=800&q=80"
+    ],
+    "location": "Electronic City, Bangalore",
+    "owner_id": "6b0808c5a5253cfc9fa32097",
+    "pricing": {
+      "hour": 120,
+      "day": 900,
+      "week": 4500,
+      "month": 13500
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08081ca5253cfc9fa3207f"
+    },
+    "title": "Fellowes AutoMax 200C Micro-Cut Paper Shredder",
+    "availability": "available",
+    "category_id": "6b08080fa5253cfc9fa32035",
+    "category_name": "Office & Business Equipment",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 2000,
+    "description": "Silent shredding of 200 sheets automatically into unreadable security particles.",
+    "images": [
+      "https://images.unsplash.com/photo-1497215728101-856f4ea42174?w=800&q=80"
+    ],
+    "location": "Avinashi Road, Coimbatore",
+    "owner_id": "6b0808c6a5253cfc9fa32098",
+    "pricing": {
+      "hour": 50,
+      "day": 350,
+      "week": 1800,
+      "month": 5200
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08081ca5253cfc9fa32080"
+    },
+    "title": "Yamaha Clavinova CLP-745 Digital Piano",
+    "availability": "available",
+    "category_id": "6b080810a5253cfc9fa32036",
+    "category_name": "Musical Instruments",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 6000,
+    "description": "GrandTouch-S wooden keys, Binaural CFX and Bosendorfer sampling, with bench.",
+    "images": [
+      "https://images.unsplash.com/photo-1520523839898-507127053c37?w=800&q=80"
+    ],
+    "location": "Indiranagar, Bangalore",
+    "owner_id": "6b0808c4a5253cfc9fa32095",
+    "pricing": {
+      "hour": 120,
+      "day": 950,
+      "week": 4800,
+      "month": 14000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08081da5253cfc9fa32081"
+    },
+    "title": "Fender American Professional II Stratocaster",
+    "availability": "available",
+    "category_id": "6b080810a5253cfc9fa32036",
+    "category_name": "Musical Instruments",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 5000,
+    "description": "V-Mod II single-coil pickups, maple fretboard, hard shell flight case, and cable.",
+    "images": [
+      "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=800&q=80"
+    ],
+    "location": "Koramangala, Bangalore",
+    "owner_id": "6b0808c5a5253cfc9fa32097",
+    "pricing": {
+      "hour": 100,
+      "day": 800,
+      "week": 4000,
+      "month": 12000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08081da5253cfc9fa32082"
+    },
+    "title": "Pearl Export Complete 5-Piece Drum Kit + Zildjian Cymbals",
+    "availability": "available",
+    "category_id": "6b080810a5253cfc9fa32036",
+    "category_name": "Musical Instruments",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 6000,
+    "description": "Poplar shells, heavy duty chrome hardware stands, crash, ride, and hi-hats.",
+    "images": [
+      "https://images.unsplash.com/photo-1519892300165-cb5542fb47c7?w=800&q=80"
+    ],
+    "location": "RS Puram, Coimbatore",
+    "owner_id": "6b0808c6a5253cfc9fa32098",
+    "pricing": {
+      "hour": 150,
+      "day": 1200,
+      "week": 6000,
+      "month": 18000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08081da5253cfc9fa32083"
+    },
+    "title": "Celestron NexStar 8SE Computerized Telescope",
+    "availability": "available",
+    "category_id": "6b080810a5253cfc9fa32037",
+    "category_name": "Hobby-Related Items",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 7000,
+    "description": "8-inch Schmidt-Cassegrain optics with motorized GoTo tracking of 40,000+ space objects.",
+    "images": [
+      "https://images.unsplash.com/photo-1506703719100-a0f3a48c0f86?w=800&q=80"
+    ],
+    "location": "Sarjapur Road, Bangalore",
+    "owner_id": "6b0808c4a5253cfc9fa32095",
+    "pricing": {
+      "hour": 150,
+      "day": 1200,
+      "week": 6000,
+      "month": 18000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08081da5253cfc9fa32084"
+    },
+    "title": "Bambu Lab X1-Carbon Combo 3D Printer (with AMS)",
+    "availability": "available",
+    "category_id": "6b080810a5253cfc9fa32037",
+    "category_name": "Hobby-Related Items",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 6000,
+    "description": "High speed multi-color 3D printing with carbon fiber filament capability and AI camera.",
+    "images": [
+      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=800&q=80"
+    ],
+    "location": "HSR Layout, Bangalore",
+    "owner_id": "6b0808c5a5253cfc9fa32097",
+    "pricing": {
+      "hour": 120,
+      "day": 950,
+      "week": 4900,
+      "month": 15000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08081da5253cfc9fa32085"
+    },
+    "title": "Bresser Professional Pottery Wheel Machine (350W)",
+    "availability": "available",
+    "category_id": "6b080810a5253cfc9fa32037",
+    "category_name": "Hobby-Related Items",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 3500,
+    "description": "Smooth foot pedal speed regulation, 25cm turntable aluminum alloy wheel, sculpting tools.",
+    "images": [
+      "https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=800&q=80"
+    ],
+    "location": "Race Course, Coimbatore",
+    "owner_id": "6b0808c6a5253cfc9fa32098",
+    "pricing": {
+      "hour": 80,
+      "day": 600,
+      "week": 3000,
+      "month": 8800
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08081da5253cfc9fa32086"
+    },
+    "title": "Rolex Submariner Date (Oystersteel 41mm)",
+    "availability": "available",
+    "category_id": "6b080810a5253cfc9fa32038",
+    "category_name": "Luxury Products",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 25000,
+    "description": "Original verified luxury timepiece in mint condition with insurance and original box.",
+    "images": [
+      "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=800&q=80"
+    ],
+    "location": "UB City, Bangalore",
+    "owner_id": "6b0808c4a5253cfc9fa32095",
+    "pricing": {
+      "hour": 500,
+      "day": 4000,
+      "week": 22000,
+      "month": 70000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08081da5253cfc9fa32087"
+    },
+    "title": "Chanel Classic Double Flap Quilted Handbag",
+    "availability": "available",
+    "category_id": "6b080810a5253cfc9fa32038",
+    "category_name": "Luxury Products",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 18000,
+    "description": "Iconic black lambskin with gold metal chain hardware. Authentication cert provided.",
+    "images": [
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=800&q=80"
+    ],
+    "location": "Lavelle Road, Bangalore",
+    "owner_id": "6b0808c5a5253cfc9fa32097",
+    "pricing": {
+      "hour": 350,
+      "day": 2800,
+      "week": 15000,
+      "month": 48000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08081ea5253cfc9fa32088"
+    },
+    "title": "Leica M11 Rangefinder Camera Body",
+    "availability": "available",
+    "category_id": "6b080810a5253cfc9fa32038",
+    "category_name": "Luxury Products",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 30000,
+    "description": "60MP BSI CMOS full-frame sensor, artisanal German brass build, with 35mm Summilux lens.",
+    "images": [
+      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800&q=80"
+    ],
+    "location": "Race Course, Coimbatore",
+    "owner_id": "6b0808c6a5253cfc9fa32098",
+    "pricing": {
+      "hour": 600,
+      "day": 4800,
+      "week": 26000,
+      "month": 85000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08081ea5253cfc9fa32089"
+    },
+    "title": "Modular 10x10ft Trade Show Pavilion & Display Booth",
+    "availability": "available",
+    "category_id": "6b080810a5253cfc9fa32039",
+    "category_name": "Temporary Business Setups",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 7000,
+    "description": "Custom printed backlit tension fabric counters, brochure stand, and LED spot lighting.",
+    "images": [
+      "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&q=80"
+    ],
+    "location": "BIEC / Yeshwanthpur, Bangalore",
+    "owner_id": "6b0808c4a5253cfc9fa32095",
+    "pricing": {
+      "hour": 300,
+      "day": 2200,
+      "week": 11000,
+      "month": 34000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08081ea5253cfc9fa3208a"
+    },
+    "title": "Mobile Barista Espresso Cart & La Marzocco Machine",
+    "availability": "available",
+    "category_id": "6b080810a5253cfc9fa32039",
+    "category_name": "Temporary Business Setups",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 15000,
+    "description": "Dual boiler commercial espresso maker, grinder, water filtration cart, for corporate events.",
+    "images": [
+      "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=800&q=80"
+    ],
+    "location": "Koramangala, Bangalore",
+    "owner_id": "6b0808c5a5253cfc9fa32097",
+    "pricing": {
+      "hour": 600,
+      "day": 4500,
+      "week": 23000,
+      "month": 72000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b08081ea5253cfc9fa3208b"
+    },
+    "title": "Pop-up Retail Wooden Kiosk & POS Cash Drawer Setup",
+    "availability": "available",
+    "category_id": "6b080810a5253cfc9fa32039",
+    "category_name": "Temporary Business Setups",
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.906Z"
+    },
+    "deposit": 6000,
+    "description": "Aesthetic collapsible timber retail island with shelf displays, tablet mount, and cash box.",
+    "images": [
+      "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&q=80"
+    ],
+    "location": "Brookefields Mall, Coimbatore",
+    "owner_id": "6b0808c6a5253cfc9fa32098",
+    "pricing": {
+      "hour": 250,
+      "day": 1800,
+      "week": 9000,
+      "month": 28000
+    },
+    "rules": "Handle with utmost care. Return in original clean state with all bundled items.",
+    "status": "approved",
+    "updated_at": {
+      "$date": "2026-11-26T10:24:08.314Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b081cac31975fbe2f116e4b"
+    },
+    "owner_id": "6b0808c7a5253cfc9fa3209a",
+    "title": "Rohan High-End Gaming PC Setup",
+    "description": "RTX 4090, 64GB DDR5, ultra-low latency monitor included.",
+    "category_id": null,
+    "category_name": "Gaming Equipment",
+    "images": [
+      "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800&q=80"
+    ],
+    "location": "Indiranagar, Bangalore",
+    "pricing": {
+      "hour": 0.0,
+      "day": 1200.0,
+      "week": 6500.0,
+      "month": 20000.0
+    },
+    "deposit": 10000.0,
+    "availability": "available",
+    "status": "approved",
+    "rules": "",
+    "created_at": {
+      "$date": "2026-11-26T11:49:00.427Z"
+    },
+    "updated_at": {
+      "$date": "2026-11-30T10:51:10.579Z"
+    }
+  }
+]

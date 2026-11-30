@@ -7,14 +7,26 @@
 <script src="/assets/js/api.js?v=2"></script><script src="/assets/js/auth.js?v=2"></script><script src="/assets/js/ui.js"></script>
 <script>
 Auth.requireAuth(['customer','owner','admin']);
-UI.pageShell('requests', `<section class="page"><div class="container"><h1 class="section-title">Booking requests</h1><p class="section-sub">Approve or reject rental requests from customers.</p>
-<div class="card" style="margin-top:20px"><div class="card-body table-wrap"><table class="table"><thead><tr><th>Product</th><th>Customer</th><th>Dates</th><th>Total</th><th>Status</th><th>Actions</th></tr></thead><tbody id="rows"></tbody></table></div></div></div></section>`);
+UI.pageShell('requests', `<section class="page"><div class="container"><h1 class="section-title">Booking requests & Fulfillment</h1><p class="section-sub">Fulfill orders, dispatch inventory, and verify return inspections.</p>
+<div class="card" style="margin-top:20px"><div class="card-body table-wrap"><table class="table"><thead><tr><th>Product & Tracking</th><th>Customer</th><th>Dates</th><th>Total</th><th>Status</th><th>Logistics Actions</th></tr></thead><tbody id="rows"></tbody></table></div></div></div></section>`);
 async function load(){const rows=document.getElementById('rows'); try{const items=await API.get('/api/bookings?as_owner=true');
- rows.innerHTML=items.map(b=>`<tr><td>${b.product_title||''}</td><td>${b.customer_name||''}</td><td class="mono" style="font-size:13px">${b.start_date} → ${b.end_date}</td><td class="mono">${UI.fmtINR(b.pricing_breakdown?.total)}</td><td>${UI.badge(b.status)}</td><td style="display:flex;gap:6px;flex-wrap:wrap">
- ${b.status==='pending'?`<button class="btn btn-sm btn-primary" onclick="setStatus('${b.id}','approved')">Approve</button><button class="btn btn-sm btn-danger" onclick="setStatus('${b.id}','rejected')">Reject</button>`:''}
- ${b.status==='confirmed'?`<button class="btn btn-sm btn-outline" onclick="setStatus('${b.id}','active')">Mark Active</button>`:''}
- ${b.status==='active'?`<button class="btn btn-sm btn-outline" onclick="setStatus('${b.id}','completed')">Complete</button>`:''}
- </td></tr>`).join('') || '<tr><td colspan="6"><div class="empty">No booking requests.</div></td></tr>';
+ rows.innerHTML=items.map(b=>`<tr>
+  <td>
+    <div style="font-weight:600">${b.product_title||''}</div>
+    <div class="mono" style="font-size:12px;color:var(--primary);font-weight:700">📦 ${b.tracking_id || 'RZ-TRK-' + b.id.slice(-6).toUpperCase()}</div>
+  </td>
+  <td>${b.customer_name||''}</td>
+  <td class="mono" style="font-size:13px">${b.start_date} → ${b.end_date}</td>
+  <td class="mono">
+    <div>${UI.fmtINR(b.pricing_breakdown?.total)}</div>
+    <div class="text-secondary" style="font-size:11px">Deposit: ${UI.fmtINR(b.pricing_breakdown?.deposit)}</div>
+  </td>
+  <td>${UI.badge(b.status)}</td>
+  <td style="display:flex;gap:6px;flex-wrap:wrap">
+    <a class="btn btn-sm btn-outline" href="/order-tracking.html?booking_id=${b.id}">Live Tracker 🚚</a>
+    ${b.status==='confirmed'?`<button class="btn btn-sm btn-primary" onclick="setStatus('${b.id}','transit')">Dispatch Item</button>`:''}
+    ${['resent','return_transit'].includes(b.status)?`<button class="btn btn-sm btn-success" style="background:var(--success);color:#fff" onclick="setStatus('${b.id}','received_by_owner')">Confirm Return & Refund</button>`:''}
+  </td></tr>`).join('') || '<tr><td colspan="6"><div class="empty">No booking requests.</div></td></tr>';
 }catch(e){rows.innerHTML=`<tr><td colspan="6">${e.message}</td></tr>`}}
 window.setStatus=async(id,status)=>{await API.patch('/api/bookings/'+id+'/status',{status}); load();};
 load();

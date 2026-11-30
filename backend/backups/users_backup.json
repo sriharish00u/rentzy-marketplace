@@ -1,0 +1,435 @@
+[
+  {
+    "_id": {
+      "$oid": "6b07df604274502caf604a1a"
+    },
+    "name": "Rajesh Kumar",
+    "email": "owner.rajesh@renthub.com",
+    "phone": "9876543210",
+    "password": "$2b$12$Im52XFawWHF14zWmMwjjHOiODwBIjOODsYopHzhu3t1FHDFLl6bdS",
+    "role": "owner",
+    "kyc_status": "verified",
+    "trust_score": 98,
+    "badges": [
+      "ID Verified",
+      "Product Verified",
+      "Top Owner"
+    ],
+    "seed": true,
+    "created_at": {
+      "$date": "2026-11-26T07:27:28.538Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b07df604274502caf604a1b"
+    },
+    "name": "Rahul Sharma",
+    "email": "renter.rahul@renthub.com",
+    "phone": "9876512345",
+    "password": "$2b$12$vWx./H0mbSsf4elCX8jTL.aA/aDT/Y2XydHyOqxUf.DCBatel/Q06",
+    "role": "customer",
+    "kyc_status": "verified",
+    "trust_score": 96,
+    "badges": [
+      "ID Verified",
+      "Top Renter"
+    ],
+    "seed": true,
+    "created_at": {
+      "$date": "2026-11-26T07:27:28.754Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b07df604274502caf604a1c"
+    },
+    "name": "Platform Admin",
+    "email": "admin@renthub.com",
+    "phone": "9999988888",
+    "password": "$2b$12$puXRsYF/s2IpTYNOtfJcxeHdIUqPgWHSyQD4nQiVbcLpyiBfUzghu",
+    "role": "admin",
+    "kyc_status": "verified",
+    "trust_score": 100,
+    "badges": [
+      "Platform Administrator"
+    ],
+    "seed": true,
+    "created_at": {
+      "$date": "2026-11-26T07:27:28.968Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0805a2a5253cfc9fa32020"
+    },
+    "email": "admin@rental.local",
+    "blocked": false,
+    "created_at": {
+      "$date": "2026-11-26T10:10:42.158Z"
+    },
+    "email_verified": true,
+    "kyc_status": "verified",
+    "name": "Platform Admin",
+    "password_hash": "$2b$12$vL66Tzn6XmvBHQvUwNV8POP7SMcBZaRG4bcr81ZZNOujWGy2XqdWG",
+    "phone": "9999999999",
+    "role": "admin",
+    "trust_score": 100,
+    "updated_at": {
+      "$date": "2026-11-26T10:10:42.158Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0805a29a4162422901cb51"
+    },
+    "name": "Demo Owner",
+    "email": "owner@rental.local",
+    "phone": "8888888888",
+    "password_hash": "$2b$12$PWVwninkEs1KcMOaWSbmG.SXWO0li18FpHgHPIyFDrOKWMil7T0F6",
+    "role": "owner",
+    "kyc_status": "verified",
+    "trust_score": 92,
+    "blocked": false,
+    "email_verified": true,
+    "created_at": {
+      "$date": "2026-11-26T10:10:42.537Z"
+    },
+    "updated_at": {
+      "$date": "2026-11-26T10:10:42.537Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0805a2a5253cfc9fa32021"
+    },
+    "email": "customer@rental.local",
+    "blocked": false,
+    "created_at": {
+      "$date": "2026-11-26T10:10:42.888Z"
+    },
+    "email_verified": true,
+    "kyc_status": "verified",
+    "name": "Demo Customer",
+    "password_hash": "$2b$12$N3oPoItZZFGbL1XEXoktdegDAhQfi1oq50/gXKtU3PQGA8cSzT9Tq",
+    "phone": "7777777777",
+    "role": "customer",
+    "trust_score": 85,
+    "updated_at": {
+      "$date": "2026-11-26T10:10:42.888Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080811a5253cfc9fa3203a"
+    },
+    "email": "admin.rajesh@rentzy.local",
+    "bio": "Rentzy Senior Operations & Trust Director",
+    "blocked": false,
+    "created_at": {
+      "$date": "2026-11-26T10:21:05.264Z"
+    },
+    "email_verified": true,
+    "kyc_status": "verified",
+    "name": "Rajesh Kumar (Rentzy Admin)",
+    "password_hash": "$2b$12$9qUw6Dssr4Pdi6NNIIStcuZiIn7DZuaYcbro8BOmGW9frmTnyu4OK",
+    "phone": "+919876543210",
+    "role": "admin",
+    "trust_score": 100,
+    "updated_at": {
+      "$date": "2026-11-26T10:21:05.264Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080811a5253cfc9fa3203b"
+    },
+    "email": "owner.aarav@rentzy.local",
+    "bio": "Specializing in premium gadgets, cinema cameras, mobility, and industrial tools across Bangalore & Coimbatore.",
+    "blocked": false,
+    "created_at": {
+      "$date": "2026-11-26T10:21:05.743Z"
+    },
+    "email_verified": true,
+    "kyc_status": "verified",
+    "name": "Aarav Sharma (Elite Equipment Rentals)",
+    "password_hash": "$2b$12$m2IdQCKTFoIPKHJoOb42l.S7I3OloenD6qhj4UPNbum1t3sxTgu2i",
+    "phone": "+919811223344",
+    "role": "owner",
+    "trust_score": 96,
+    "updated_at": {
+      "$date": "2026-11-26T10:21:05.743Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080812a5253cfc9fa3203c"
+    },
+    "email": "owner.priya@rentzy.local",
+    "bio": "Verified host offering vetted studio apartments, luxury stays, event spaces, and high-end furniture.",
+    "blocked": false,
+    "created_at": {
+      "$date": "2026-11-26T10:21:06.303Z"
+    },
+    "email_verified": true,
+    "kyc_status": "verified",
+    "name": "Priya Nair (UrbanSpaces & Living Hub)",
+    "password_hash": "$2b$12$JxxBtXrJPzgf71rNkFyoc.kwevE5WvcMquqyE1ei3fZY1/DVvsBAG",
+    "phone": "+919822334455",
+    "role": "owner",
+    "trust_score": 94,
+    "updated_at": {
+      "$date": "2026-11-26T10:21:06.303Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080812a5253cfc9fa3203d"
+    },
+    "email": "owner.karthik@rentzy.local",
+    "bio": "Commercial fleet operator, adventure & camping curator, gaming rigs and industrial tools provider.",
+    "blocked": false,
+    "created_at": {
+      "$date": "2026-11-26T10:21:06.720Z"
+    },
+    "email_verified": true,
+    "kyc_status": "verified",
+    "name": "Karthik Verma (Velocity & Craft Gear)",
+    "password_hash": "$2b$12$GJ..Q9ibcy6djCXuDfAk/ubKoT3fyN/XRgMw8J4n.akQvAxhRAHTS",
+    "phone": "+919833445566",
+    "role": "owner",
+    "trust_score": 92,
+    "updated_at": {
+      "$date": "2026-11-26T10:21:06.719Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080813a5253cfc9fa3203e"
+    },
+    "email": "customer.ananya@rentzy.local",
+    "bio": "Independent documentary producer frequently renting creative and travel setups.",
+    "blocked": false,
+    "created_at": {
+      "$date": "2026-11-26T10:21:07.122Z"
+    },
+    "email_verified": true,
+    "kyc_status": "verified",
+    "name": "Ananya Iyer (Filmmaker & Creator)",
+    "password_hash": "$2b$12$bx8mclYiCkFxQmj2YazPgO45E1cClltp/aibbHL/YRuiQ0DF1KC6.",
+    "phone": "+919844556677",
+    "role": "customer",
+    "trust_score": 95,
+    "updated_at": {
+      "$date": "2026-11-26T10:21:07.122Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080813a5253cfc9fa3203f"
+    },
+    "email": "customer.rohan@rentzy.local",
+    "bio": "Remote consultant renting workspaces, gaming consoles, bikes, and home essentials.",
+    "blocked": false,
+    "created_at": {
+      "$date": "2026-11-26T10:21:07.690Z"
+    },
+    "email_verified": true,
+    "kyc_status": "verified",
+    "name": "Rohan Deshmukh (Tech Consultant & Nomad)",
+    "password_hash": "$2b$12$GQ5YLZtRv42Op7CmCwRGpOZUp8G8V410WNzvLCU3qye8IRX1Kq.gC",
+    "phone": "+919855667788",
+    "role": "customer",
+    "trust_score": 90,
+    "updated_at": {
+      "$date": "2026-11-26T10:21:07.690Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b080814a5253cfc9fa32040"
+    },
+    "email": "customer.meera@rentzy.local",
+    "bio": "Wedding and corporate event stylist renting luxury items, occasion wear, and staging equipment.",
+    "blocked": false,
+    "created_at": {
+      "$date": "2026-11-26T10:21:08.306Z"
+    },
+    "email_verified": true,
+    "kyc_status": "verified",
+    "name": "Meera Sen (Event Designer)",
+    "password_hash": "$2b$12$ws9DOccf/zbehvgHAEwNPuzzi7b8U60EoUz6ak7suC2ILPI/VxHAW",
+    "phone": "+919866778899",
+    "role": "customer",
+    "trust_score": 93,
+    "updated_at": {
+      "$date": "2026-11-26T10:21:08.305Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0808c4a5253cfc9fa32094"
+    },
+    "email": "admin.rajesh@rentzy.com",
+    "bio": "Rentzy Senior Operations & Trust Director",
+    "blocked": false,
+    "created_at": {
+      "$date": "2026-11-26T10:24:04.041Z"
+    },
+    "email_verified": true,
+    "kyc_status": "verified",
+    "name": "Rajesh Kumar (Rentzy Admin)",
+    "password_hash": "$2b$12$CFdKD0uLyR9X3DUJLAwQxuSUDjxyP.WCcof./fEVJAXJ6bSsaZnW.",
+    "phone": "+919876543210",
+    "role": "admin",
+    "trust_score": 100,
+    "updated_at": {
+      "$date": "2026-11-26T10:24:04.041Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0808c5a5253cfc9fa32097"
+    },
+    "email": "owner.priya@rentzy.com",
+    "bio": "Verified host offering vetted studio apartments, luxury stays, event spaces, and high-end furniture.",
+    "blocked": false,
+    "created_at": {
+      "$date": "2026-11-26T10:24:05.291Z"
+    },
+    "email_verified": true,
+    "kyc_status": "verified",
+    "name": "Priya Nair (UrbanSpaces & Living Hub)",
+    "password_hash": "$2b$12$dzln2Ka3K7OruelQp4yKwu5YZHHJmtqQUDDWDODnBnpnfdter2Oby",
+    "phone": "+919822334455",
+    "role": "owner",
+    "trust_score": 94,
+    "updated_at": {
+      "$date": "2026-11-26T10:24:05.291Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0808c6a5253cfc9fa32098"
+    },
+    "email": "owner.karthik@rentzy.com",
+    "bio": "Commercial fleet operator, adventure & camping curator, gaming rigs and industrial tools provider.",
+    "blocked": false,
+    "created_at": {
+      "$date": "2026-11-26T10:24:06.083Z"
+    },
+    "email_verified": true,
+    "kyc_status": "verified",
+    "name": "Karthik Verma (Velocity & Craft Gear)",
+    "password_hash": "$2b$12$cHcJ3gVv7qitLB1ai4TUjemGcnyciVysepNZgXqJypMlV2PtDs1rW",
+    "phone": "+919833445566",
+    "role": "owner",
+    "trust_score": 92,
+    "updated_at": {
+      "$date": "2026-11-26T10:24:06.083Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0808c6a5253cfc9fa32099"
+    },
+    "email": "customer.ananya@rentzy.com",
+    "bio": "Independent documentary producer frequently renting creative and travel setups.",
+    "blocked": false,
+    "created_at": {
+      "$date": "2026-11-26T10:24:06.895Z"
+    },
+    "email_verified": true,
+    "kyc_status": "verified",
+    "name": "Ananya Iyer (Filmmaker & Creator)",
+    "password_hash": "$2b$12$DQckQU2VD0lh2Y3XwFpmo.4FatW/6R6QyJWTFu/q0IUeS1.MkGaBm",
+    "phone": "+919844556677",
+    "role": "customer",
+    "trust_score": 95,
+    "updated_at": {
+      "$date": "2026-11-26T10:24:06.895Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0808c7a5253cfc9fa3209a"
+    },
+    "email": "customer.rohan@rentzy.com",
+    "bio": "Remote consultant renting workspaces, gaming consoles, bikes, and home essentials.",
+    "blocked": false,
+    "created_at": {
+      "$date": "2026-11-26T10:24:07.273Z"
+    },
+    "email_verified": true,
+    "kyc_status": "verified",
+    "name": "Rohan Deshmukh (Tech Consultant & Nomad)",
+    "password_hash": "$2b$12$ad.muH4xI9xDStHMISVRSOwX51IP/8fhzkpMjtk9rkx/vVQvaBsoK",
+    "phone": "+919855667788",
+    "role": "customer",
+    "trust_score": 95,
+    "updated_at": {
+      "$date": "2026-11-26T11:49:06.671Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0808c7a5253cfc9fa3209b"
+    },
+    "email": "customer.meera@rentzy.com",
+    "bio": "Wedding and corporate event stylist renting luxury items, occasion wear, and staging equipment.",
+    "blocked": false,
+    "created_at": {
+      "$date": "2026-11-26T10:24:07.919Z"
+    },
+    "email_verified": true,
+    "kyc_status": "verified",
+    "name": "Meera Sen (Event Designer)",
+    "password_hash": "$2b$12$JQnBg54lFZzMiZoI7iccFOJjp6CTd2u6k2MkUWjA5BbyfzaxV7Xke",
+    "phone": "+919866778899",
+    "role": "customer",
+    "trust_score": 93,
+    "updated_at": {
+      "$date": "2026-11-26T11:29:33.151Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0bdcf0cd46a67c446e2d2d"
+    },
+    "name": "Test User E2E",
+    "email": "testuser_1795939561_b4er@example.com",
+    "phone": "9307965292",
+    "password_hash": "$2b$12$Wt0JaxhGFfQFOVArBn6QXuk6oSqj307IhXoaeylkzx9p1zpXIzRC.",
+    "role": "user",
+    "kyc_status": "rejected",
+    "trust_score": 50,
+    "blocked": false,
+    "email_verified": true,
+    "created_at": {
+      "$date": "2026-11-29T08:06:08.846Z"
+    },
+    "updated_at": {
+      "$date": "2026-11-30T10:56:59.250Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0d4f2121ce7799ef85fae8"
+    },
+    "name": "PW E2E User",
+    "email": "pwtest_1796034305362_q6e3@example.com",
+    "phone": "9776219721",
+    "password_hash": "$2b$12$9Su2yBH26Z60A0qeJWUCY.sa9IY2Urpo2zeZbaStbgOMGeOpUkReG",
+    "role": "user",
+    "kyc_status": "verified",
+    "trust_score": 95,
+    "blocked": true,
+    "email_verified": true,
+    "created_at": {
+      "$date": "2026-11-30T10:25:37.385Z"
+    },
+    "updated_at": {
+      "$date": "2026-11-30T10:56:49.238Z"
+    }
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "_id": {
+      "$oid": "6b08094e9a4162422901cb55"
+    },
+    "booking_id": "6b08094e9a4162422901cb54",
+    "customer_id": "6b0808c6a5253cfc9fa32099",
+    "owner_id": "6b0808c4a5253cfc9fa32095",
+    "amount": 20820.0,
+    "currency": "INR",
+    "method": "upi_intent_mock",
+    "status": "paid",
+    "intent_url": "upi://pay?pa=rentalmarketplace@upi&pn=Rental%20Marketplace&am=20820.00&cu=INR&tn=Booking%206b08094e9a4162422901cb54&tr=E4A1E5D158AC",
+    "txn_ref": "E4A1E5D158AC",
+    "pa": "rentalmarketplace@upi",
+    "created_at": {
+      "$date": "2026-11-26T10:26:22.569Z"
+    },
+    "updated_at": {
+      "$date": "2026-11-26T10:26:23.175Z"
+    },
+    "callback_payload": {
+      "payment_id": "6b08094e9a4162422901cb55",
+      "status": "success"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0bdd35cd46a67c446e2d2f"
+    },
+    "booking_id": "6b0bdd35cd46a67c446e2d2e",
+    "customer_id": "6b0bdcf0cd46a67c446e2d2d",
+    "owner_id": "6b0808c7a5253cfc9fa3209a",
+    "amount": 11260.0,
+    "currency": "INR",
+    "method": "upi_intent_mock",
+    "status": "paid",
+    "intent_url": "upi://pay?pa=rentalmarketplace@upi&pn=Rental%20Marketplace&am=11260.00&cu=INR&tn=Booking%206b0bdd35cd46a67c446e2d2e&tr=5136AE8F3F2A",
+    "txn_ref": "5136AE8F3F2A",
+    "pa": "rentalmarketplace@upi",
+    "created_at": {
+      "$date": "2026-11-29T08:07:17.797Z"
+    },
+    "updated_at": {
+      "$date": "2026-11-29T08:07:18.646Z"
+    },
+    "callback_payload": {
+      "payment_id": "6b0bdd35cd46a67c446e2d2f",
+      "status": "success"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0d4f5e21ce7799ef85faea"
+    },
+    "booking_id": "6b0d4f5c21ce7799ef85fae9",
+    "customer_id": "6b0d4f2121ce7799ef85fae8",
+    "owner_id": "6b0808c7a5253cfc9fa3209a",
+    "amount": 11260.0,
+    "currency": "INR",
+    "method": "upi_intent_mock",
+    "status": "paid",
+    "intent_url": "upi://pay?pa=rentalmarketplace@upi&pn=Rental%20Marketplace&am=11260.00&cu=INR&tn=Booking%206b0d4f5c21ce7799ef85fae9&tr=8838B960A8BF",
+    "txn_ref": "8838B960A8BF",
+    "pa": "rentalmarketplace@upi",
+    "created_at": {
+      "$date": "2026-11-30T10:26:38.311Z"
+    },
+    "updated_at": {
+      "$date": "2026-11-30T10:26:51.365Z"
+    },
+    "callback_payload": {
+      "payment_id": "6b0d4f5e21ce7799ef85faea",
+      "status": "success"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0d5799ba7c15157cb92d83"
+    },
+    "booking_id": "6b0d5798ba7c15157cb92d82",
+    "customer_id": "6b0808c4a5253cfc9fa32094",
+    "owner_id": "6b0808c7a5253cfc9fa3209a",
+    "amount": 10000.0,
+    "currency": "INR",
+    "method": "upi_intent_mock",
+    "status": "paid",
+    "intent_url": "upi://pay?pa=rentalmarketplace@upi&pn=Rental%20Marketplace&am=10000.00&cu=INR&tn=Booking%206b0d5798ba7c15157cb92d82&tr=5B3CB683A8ED",
+    "txn_ref": "5B3CB683A8ED",
+    "pa": "rentalmarketplace@upi",
+    "created_at": {
+      "$date": "2026-11-30T11:01:45.653Z"
+    },
+    "updated_at": {
+      "$date": "2026-11-30T11:04:07.156Z"
+    },
+    "callback_payload": {
+      "payment_id": "6b0d5799ba7c15157cb92d83",
+      "status": "success"
+    }
+  }
+]

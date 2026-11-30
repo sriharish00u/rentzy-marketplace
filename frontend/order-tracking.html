@@ -1,0 +1,255 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Order Logistics & Tracking - Rentzy</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/tokens.css"><link rel="stylesheet" href="/assets/css/base.css"><link rel="stylesheet" href="/assets/css/components.css">
+<style>
+/* Responsive Tracking Stepper */
+.stepper {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  margin: 32px 0 24px;
+}
+.stepper::before {
+  content: '';
+  position: absolute;
+  top: 18px;
+  left: 30px;
+  right: 30px;
+  height: 4px;
+  background: var(--border);
+  z-index: 1;
+}
+.stepper-progress {
+  position: absolute;
+  top: 18px;
+  left: 30px;
+  height: 4px;
+  background: var(--primary);
+  z-index: 2;
+  transition: width 0.4s ease;
+}
+.step-item {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 14%;
+}
+.step-circle {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #fff;
+  border: 3px solid var(--border);
+  color: var(--text-secondary);
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  font-size: 14px;
+  transition: all .2s ease;
+}
+.step-item.active .step-circle {
+  border-color: var(--primary);
+  background: var(--primary);
+  color: #fff;
+  box-shadow: 0 0 0 4px rgba(15, 82, 186, 0.2);
+}
+.step-item.completed .step-circle {
+  border-color: var(--success);
+  background: var(--success);
+  color: #fff;
+}
+.step-label {
+  font-size: 11px;
+  font-weight: 600;
+  margin-top: 8px;
+  color: var(--text-secondary);
+}
+.step-item.active .step-label { color: var(--primary); font-weight: 700; }
+.step-item.completed .step-label { color: var(--success); }
+
+@media (max-width: 768px) {
+  .stepper {
+    flex-direction: column;
+    gap: 16px;
+    align-items: flex-start;
+  }
+  .stepper::before {
+    top: 10px;
+    bottom: 10px;
+    left: 18px;
+    right: auto;
+    width: 3px;
+    height: auto;
+  }
+  .stepper-progress {
+    top: 10px;
+    left: 18px;
+    width: 3px !important;
+    height: 0%;
+    transition: height 0.4s ease;
+  }
+  .step-item {
+    flex-direction: row;
+    gap: 14px;
+    width: 100%;
+    text-align: left;
+  }
+  .step-label { margin-top: 0; font-size: 13px; }
+}
+</style>
+</head><body><div id="app-nav"></div><main id="app-main"></main>
+<script src="/assets/js/joyful-loader.js"></script>
+<script src="/assets/js/api.js?v=3"></script><script src="/assets/js/auth.js?v=3"></script><script src="/assets/js/ui.js?v=3"></script>
+<script>
+const u = Auth.requireAuth(['customer','owner','admin','user']);
+const bid = new URLSearchParams(location.search).get('booking_id');
+
+UI.pageShell('bookings', `
+<section class="page"><div class="container" style="max-width:880px">
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+    <div>
+      <h1 class="section-title">Order Logistics & Tracking</h1>
+      <p class="section-sub">End-to-end custody tracking, delivery confirmation, and escrow refund verification.</p>
+    </div>
+    <a class="btn btn-outline" href="/my-bookings.html">← Back to My Rentals</a>
+  </div>
+  <div id="tracker-wrap" style="margin-top:20px"></div>
+</div></section>`);
+
+// 7-Step Lifecycle Pipeline
+const STAGES = [
+  { key: 'confirmed', label: '1. Confirmed', desc: 'Booking auto-confirmed & deposit held in escrow.' },
+  { key: 'transit', label: '2. In Transit', desc: 'Item is dispatched by owner to renter.' },
+  { key: 'received_by_cus', label: '3. Received by Customer', desc: 'Customer has inspected and received the asset.' },
+  { key: 'resent', label: '4. Return Dispatched', desc: 'Customer has dispatched the item back.' },
+  { key: 'return_transit', label: '5. Return In Transit', desc: 'Item is in return delivery route.' },
+  { key: 'received_by_owner', label: '6. Received by Owner', desc: 'Owner has received and verified asset condition.' },
+  { key: 'refunded', label: '7. Deposit Refunded', desc: 'Escrow security deposit returned to customer balance.' }
+];
+
+function getStageIndex(status) {
+  if (['pending'].includes(status)) return 0;
+  if (['confirmed'].includes(status)) return 0;
+  if (['transit', 'in_transit'].includes(status)) return 1;
+  if (['received_by_cus', 'active'].includes(status)) return 2;
+  if (['resent', 'return_requested'].includes(status)) return 3;
+  if (['return_transit'].includes(status)) return 4;
+  if (['received_by_owner', 'returned', 'inspection_pending'].includes(status)) return 5;
+  if (['refunded', 'completed'].includes(status)) return 6;
+  return 0;
+}
+
+async function loadTracker() {
+  const wrap = document.getElementById('tracker-wrap');
+  UI.loading(wrap);
+  try {
+    const b = await API.get('/api/bookings/' + bid);
+    const currIdx = getStageIndex(b.status);
+    const pct = Math.round((currIdx / (STAGES.length - 1)) * 100);
+    const isOwner = (u.id === b.owner_id || u.role === 'admin');
+    const isCustomer = (u.id === b.customer_id || u.role === 'admin');
+
+    wrap.innerHTML = `
+      <div class="card"><div class="card-body">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;border-bottom:1px solid var(--border);padding-bottom:16px">
+          <div>
+            <div style="font-size:12px;color:var(--text-secondary);text-transform:uppercase;letter-spacing:.05em">Tracking Reference</div>
+            <div class="mono" style="font-size:22px;font-weight:800;color:var(--primary);margin-top:2px">${b.tracking_id || 'RZ-TRK-' + b.id.slice(-6).toUpperCase()}</div>
+          </div>
+          <div>
+            ${UI.badge(b.status)}
+            <span class="badge ${b.payment_status==='paid'?'badge-success':'badge-warning'}" style="margin-left:6px">${b.payment_status}</span>
+          </div>
+        </div>
+
+        <!-- Stepper -->
+        <div class="stepper">
+          <div class="stepper-progress" style="width:${pct}%"></div>
+          ${STAGES.map((s, idx) => {
+            let cls = '';
+            if (idx < currIdx) cls = 'completed';
+            else if (idx === currIdx) cls = 'active';
+            return `
+              <div class="step-item ${cls}">
+                <div class="step-circle">${idx < currIdx ? '✓' : idx + 1}</div>
+                <div class="step-label">${s.label}</div>
+              </div>`;
+          }).join('')}
+        </div>
+
+        <div style="background:var(--surface-subtle);padding:16px;border-radius:8px;margin-top:16px">
+          <div style="font-weight:700">${STAGES[currIdx].label}: ${STAGES[currIdx].desc}</div>
+          <div class="text-secondary" style="font-size:13px;margin-top:4px">
+            Product: <strong>${b.product_title}</strong> · Dates: <strong>${b.start_date} → ${b.end_date}</strong> · Total: <strong>${UI.fmtINR(b.pricing_breakdown?.total)}</strong> (Deposit: <strong>${UI.fmtINR(b.pricing_breakdown?.deposit)}</strong>)
+          </div>
+        </div>
+
+        <!-- Action Controls based on Role -->
+        <div style="margin-top:20px;display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+          <span style="font-weight:600;font-size:13px;margin-right:8px">Available Stage Updates:</span>
+
+          ${currIdx === 0 && isOwner ? `
+            <button class="btn btn-primary btn-sm" onclick="advanceStep('transit')">Dispatch Item (Mark In Transit) →</button>
+          ` : ''}
+
+          ${currIdx === 1 && isCustomer ? `
+            <button class="btn btn-primary btn-sm" onclick="advanceStep('received_by_cus')">Confirm Item Received ✓</button>
+          ` : ''}
+
+          ${currIdx === 2 && isCustomer ? `
+            <button class="btn btn-outline btn-sm" onclick="advanceStep('resent')">Dispatch Return to Owner →</button>
+          ` : ''}
+
+          ${currIdx === 3 && isOwner ? `
+            <button class="btn btn-outline btn-sm" onclick="advanceStep('return_transit')">Confirm Return In Transit →</button>
+          ` : ''}
+
+          ${(currIdx === 3 || currIdx === 4) && isOwner ? `
+            <button class="btn btn-success btn-sm" style="background:var(--success);color:#fff" onclick="advanceStep('received_by_owner')">Confirm Return Received & Refund Deposit (${UI.fmtINR(b.pricing_breakdown?.deposit)}) ✓</button>
+          ` : ''}
+
+          ${currIdx === 6 ? `
+            <span class="badge badge-success" style="padding:6px 14px;font-size:13px">✓ Complete: Security deposit ₹${b.pricing_breakdown?.deposit} credited back</span>
+          ` : ''}
+        </div>
+
+        <!-- Audit History -->
+        <div style="margin-top:28px">
+          <h4 style="font-weight:700;font-size:15px;margin-bottom:12px">Timeline & Audit Events</h4>
+          <div style="display:flex;flex-direction:column;gap:10px">
+            ${(b.tracking_history || []).map(h => `
+              <div style="display:flex;justify-content:space-between;align-items:center;padding:10px 14px;background:#fff;border:1px solid var(--border);border-radius:8px;font-size:13px">
+                <div>
+                  <strong>${h.title || h.step.replace(/_/g, ' ')}</strong>
+                  <div class="text-secondary" style="font-size:12px">${h.note || ''} ${h.updated_by ? `(by ${h.updated_by})` : ''}</div>
+                </div>
+                <div class="mono text-secondary" style="font-size:12px">${h.time ? new Date(h.time).toLocaleString() : ''}</div>
+              </div>
+            `).join('') || '<div class="empty">No events recorded.</div>'}
+          </div>
+        </div>
+
+      </div></div>
+    `;
+  } catch (err) {
+    UI.error(wrap, err);
+  }
+}
+
+window.advanceStep = async (nextStep) => {
+  try {
+    await API.patch('/api/bookings/' + bid + '/status', { status: nextStep });
+    loadTracker();
+  } catch (err) {
+    alert('Error updating status: ' + (err.message || err));
+  }
+};
+
+loadTracker();
+</script></body></html>
