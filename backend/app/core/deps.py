@@ -25,6 +25,23 @@ async def get_current_user(creds: HTTPAuthorizationCredentials | None = Depends(
     return user
 
 
+async def get_optional_user(creds: HTTPAuthorizationCredentials | None = Depends(bearer)):
+    if not creds:
+        return None
+    payload = decode_token(creds.credentials)
+    if not payload or not payload.get("sub"):
+        return None
+    user_id = payload["sub"]
+    if not ObjectId.is_valid(user_id):
+        return None
+    db = get_db()
+    user = await db.users.find_one({"_id": ObjectId(user_id)})
+    if not user or user.get("blocked"):
+        return None
+    user["id"] = str(user["_id"])
+    return user
+
+
 def require_roles(*roles: str):
     async def checker(user=Depends(get_current_user)):
         user_role = user.get("role")

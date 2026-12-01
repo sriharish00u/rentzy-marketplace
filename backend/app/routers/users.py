@@ -19,7 +19,8 @@ async def get_me(user=Depends(get_current_user)):
 @router.put("/me")
 async def update_me(payload: dict, user=Depends(get_current_user)):
     db = get_db()
-    allowed = {"name", "phone", "profile", "address", "bank_details", "kyc_status"}
+    # Never allow users to self-verify KYC or alter privilege/trust fields
+    allowed = {"name", "phone", "profile", "address", "bank_details"}
     update = {k: v for k, v in payload.items() if k in allowed}
     update["updated_at"] = datetime.now(timezone.utc)
     await db.users.update_one({"_id": user["_id"]}, {"$set": update})
@@ -89,8 +90,13 @@ async def block_user(user_id: str, payload: dict, admin=Depends(require_roles(AD
 async def verify_user(user_id: str, payload: dict, admin=Depends(require_roles(ADMIN))):
     if not ObjectId.is_valid(user_id):
         raise HTTPException(status_code=400, detail="Invalid user id")
-    db = get_db()
     status_val = payload.get("kyc_status", "verified")
+    if status_val not in {"pending", "verified", "rejected"}:
+        raise HTTPException(status_code=400, detail="Invalid KYC status")
+    db = get_db()
+    target = await db.users.find_one({"_id": ObjectId(user_id)})
+    if not target:
+        raise HTTPException(status_code=404, detail="User not found")
     await db.users.update_one({"_id": ObjectId(user_id)}, {"$set": {"kyc_status": status_val, "trust_score": 95 if status_val=="verified" else 50, "updated_at": datetime.now(timezone.utc)}})
     return {"ok": True, "kyc_status": status_val}
 
@@ -105,6 +111,5 @@ async def delete_user(user_id: str, admin=Depends(require_roles(ADMIN))):
         raise HTTPException(status_code=404, detail="User not found")
     if target.get("role") == ADMIN:
         raise HTTPException(status_code=400, detail="Administrator accounts cannot be deleted")
-    res = await db.users.delete_one({"_id": ObjectId(user_id)})
-    return {"ok": True, "message": "User deleted"}
+    await db.users.delete_one({"_id": ObjectId(user_id)})
     return {"ok": True, "deleted_id": user_id}

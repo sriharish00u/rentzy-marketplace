@@ -14,3 +14,4 @@ async def ensure_indexes():
     await db.payments.create_index([("booking_id", 1)])
     await db.otps.create_index("key", unique=True)
     await db.notifications.create_index([("user_id", 1), ("created_at", -1)])
+    await db.categories.create_index("slug", unique=True)

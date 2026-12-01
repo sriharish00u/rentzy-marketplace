@@ -85,6 +85,8 @@ async def create_booking(payload: dict, user=Depends(require_roles(CUSTOMER, OWN
     product = await db.products.find_one({"_id": ObjectId(product_id), "status": "approved"})
     if not product:
         raise HTTPException(status_code=404, detail="Product not available")
+    if str(product.get("owner_id")) == str(user["_id"]):
+        raise HTTPException(status_code=400, detail="Cannot book your own product")
     start = payload.get("start_date")
     end = payload.get("end_date")
     if not start or not end or start > end:
@@ -93,7 +95,14 @@ async def create_booking(payload: dict, user=Depends(require_roles(CUSTOMER, OWN
     if not ok:
         raise HTTPException(status_code=409, detail="Product not available for selected dates")
     duration_unit = payload.get("duration_unit", "day")
-    duration = int(payload.get("duration", 1))
+    if duration_unit not in {"hour", "day", "week", "month"}:
+        raise HTTPException(status_code=400, detail="Invalid duration_unit")
+    try:
+        duration = int(payload.get("duration", 1))
+    except (TypeError, ValueError):
+        raise HTTPException(status_code=400, detail="Invalid duration")
+    if duration < 1 or duration > 365:
+        raise HTTPException(status_code=400, detail="Duration must be between 1 and 365")
     totals = compute_total(product.get("pricing", {}), duration_unit, duration, float(product.get("deposit", 0)))
     tracking_id = generate_tracking_id()
     doc = {
@@ -134,6 +143,10 @@ async def update_booking_status(booking_id: str, payload: dict, user=Depends(get
         raise HTTPException(status_code=404, detail="Not found")
     uid = str(user["_id"])
     role = user["role"]
+    is_owner = uid == str(b.get("owner_id"))
+    is_customer = uid == str(b.get("customer_id"))
+    if role != ADMIN and not (is_owner or is_customer):
+        raise HTTPException(status_code=403, detail="Not authorized to update this booking")
     new_status = payload.get("status")
     
     # 7-stage user order tracking pipeline:
@@ -149,6 +162,14 @@ async def update_booking_status(booking_id: str, payload: dict, user=Depends(get
     }
     if new_status not in allowed:
         raise HTTPException(status_code=400, detail="Invalid status")
+
+    owner_only = {"approved", "rejected", "transit", "in_transit", "return_transit", "received_by_owner", "returned", "inspection_pending", "refunded", "completed"}
+    customer_only = {"received_by_cus", "active", "resent", "return_requested", "cancelled"}
+    if role != ADMIN:
+        if new_status in owner_only and not is_owner:
+            raise HTTPException(status_code=403, detail="Only the owner can perform this stage update")
+        if new_status in customer_only and not is_customer:
+            raise HTTPException(status_code=403, detail="Only the customer can perform this stage update")
 
     update_fields = {"status": new_status, "updated_at": datetime.now(timezone.utc)}
     

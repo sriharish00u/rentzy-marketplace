@@ -45,7 +45,15 @@ async def create_upi_intent(payload: dict, user=Depends(require_roles(CUSTOMER, 
 
 @router.get("/booking/{booking_id}")
 async def payments_for_booking(booking_id: str, user=Depends(get_current_user)):
+    if not ObjectId.is_valid(booking_id):
+        raise HTTPException(status_code=400, detail="Valid booking_id required")
     db = get_db()
+    booking = await db.bookings.find_one({"_id": ObjectId(booking_id)})
+    if not booking:
+        raise HTTPException(status_code=404, detail="Booking not found")
+    uid = str(user["_id"])
+    if user["role"] != ADMIN and uid not in {str(booking.get("customer_id")), str(booking.get("owner_id"))}:
+        raise HTTPException(status_code=403, detail="Forbidden")
     items = []
     async for p in db.payments.find({"booking_id": booking_id}).sort("created_at", -1):
         items.append(serialize_doc(p))
