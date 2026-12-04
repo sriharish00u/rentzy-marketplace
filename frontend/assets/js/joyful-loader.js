@@ -12,9 +12,9 @@
     <div class="joyful-loader-content">
       <div class="joyful-icon-wrapper">
         <div class="joyful-aura"></div>
-        <div class="joyful-bubble">✨</div>
+        <img src="/assets/img/logo.png" alt="TAKEZY" style="position:relative;width:72px;height:72px;border-radius:18px;object-fit:contain;box-shadow:0 12px 28px -4px rgba(15,82,186,0.38);animation:joyfulBounce 1.6s cubic-bezier(0.28,0.84,0.42,1) infinite;">
       </div>
-      <div class="joyful-title"><span>Rentzy</span></div>
+      <div class="joyful-title"><span>TAKEZY</span></div>
       <div class="joyful-status" id="joyful-loader-status">
         <span>Connecting to server</span>
         <span class="joyful-dots"><span></span><span></span><span></span></span>

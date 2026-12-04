@@ -30,7 +30,7 @@
     const right = u ? `<span class="text-secondary" style="font-size:13px">${u.name}</span><button class="btn btn-outline btn-sm" onclick="Auth.logout()">Logout</button>` : `<a class="btn btn-outline btn-sm" href="/login.html">Login</a><a class="btn btn-primary btn-sm" href="/register.html">Get Started</a>`;
     document.getElementById('app-nav').innerHTML = `
       <div class="topbar"><div class="container topbar-inner" style="position:relative">
-        <a class="brand" href="${u ? (u.role==='admin'?'/admin-dashboard.html':'/owner-dashboard.html') : '/index.html'}"><span class="brand-mark">R</span>Rentzy</a>
+        <a class="brand" href="${u ? (u.role==='admin'?'/admin-dashboard.html':'/owner-dashboard.html') : '/index.html'}"><img src="/assets/img/logo.png" alt="TAKEZY" style="width:36px;height:36px;border-radius:10px;object-fit:contain">TAKEZY</a>
         <button class="mobile-nav-toggle" id="mobileMenuBtn" aria-label="Toggle navigation">☰</button>
         <nav class="nav" id="mainNav">${links}</nav>
         <div class="nav-actions">${right}</div>
